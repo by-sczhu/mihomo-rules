@@ -75,15 +75,15 @@ proxy-groups:
   # Media流媒体策略
   - {name: Spotify,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Spotify.png}
   - {name: Netflix,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Netflix.png}
-  - {name: Disney,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Disney.png}
+  # - {name: Disney,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Disney.png}
   - {name: HBO,          <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/HBO_Max.png}
-  - {name: Porn,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Pornhub.png}
+  # - {name: Porn,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Pornhub.png}
   - {name: Media,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Streaming.png}
   # Game服务策略
-  - {name: Xbox,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Xbox.png}
+  # - {name: Xbox,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Xbox.png}
   - {name: Steam,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Steam.png}
-  - {name: Nintendo,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Nintendo.png}
-  - {name: Playstation,  <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/PlayStation.png}
+  # - {name: Nintendo,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Nintendo.png}
+  # - {name: Playstation,  <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/PlayStation.png}
   - {name: Game,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Game.png}
   # Speedtest服务策略
   - {name: Speedtest,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Speedtest.png}
@@ -118,11 +118,11 @@ rules:
   - RULE-SET,proxy_custom,国外代理
   
   # 国内服务
-  - RULE-SET,alibaba,DIRECT
-  - RULE-SET,jd,DIRECT
-  - RULE-SET,tencent,DIRECT
-  - RULE-SET,bytedance,DIRECT
-  - RULE-SET,tracker,DIRECT  
+  # - RULE-SET,alibaba,DIRECT
+  # - RULE-SET,jd,DIRECT
+  # - RULE-SET,tencent,DIRECT
+  # - RULE-SET,bytedance,DIRECT
+  # - RULE-SET,tracker,DIRECT  
 
   # 屏蔽 UDP 443（QUIC）
   # - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
@@ -137,7 +137,7 @@ rules:
   - RULE-SET,ai_ip,AI,no-resolve
   
   # Apple 服务
-  - RULE-SET,icloud@cn,DIRECT
+  # - RULE-SET,icloud@cn,DIRECT
   - RULE-SET,apple-cn,DIRECT
   - RULE-SET,apple,Apple
   - RULE-SET,apple_ip,Apple,no-resolve
@@ -156,7 +156,7 @@ rules:
   # Microsoft 服务
   - RULE-SET,microsoft-cn,DIRECT
   - RULE-SET,microsoft,Microsoft
-  - RULE-SET,onedrive,Microsoft
+  # - RULE-SET,onedrive,Microsoft
  
   # Social 服务
   - RULE-SET,telegram,Telegram
@@ -174,19 +174,21 @@ rules:
   - RULE-SET,spotify,Spotify
   - RULE-SET,netflix,Netflix
   - RULE-SET,netflix_ip,Netflix,no-resolve 
-  - RULE-SET,disney,Disney
+  # - RULE-SET,disney,Disney
   - RULE-SET,hbo,HBO
-  - RULE-SET,category-porn,Porn
+  # - RULE-SET,category-porn,Porn
+  # - RULE-SET,category-media-cn,DIRECT    
   - RULE-SET,category-media,Media
   
   # Game 服务
-  - RULE-SET,nintendo-cn,DIRECT
-  - RULE-SET,nintendo,Nintendo
+  # - RULE-SET,nintendo-cn,DIRECT
+  # - RULE-SET,nintendo,Nintendo
   - RULE-SET,steam-cn,DIRECT
   - RULE-SET,steam,Steam
-  - RULE-SET,playstation,Playstation
-  - RULE-SET,xbox,Xbox
-  - RULE-SET,category-games,Game
+  # - RULE-SET,playstation,Playstation
+  # - RULE-SET,xbox,Xbox
+  - RULE-SET,category-games-cn,DIRECT
+  - RULE-SET,category-games-!cn,Game
 
   # Speedtest 服务
   - RULE-SET,speedtest,Speedtest
@@ -198,6 +200,7 @@ rules:
   - RULE-SET,cn_ip,DIRECT,no-resolve
 
   # 非中国大陆兜底策略
+  - RULE-SET,gfw,国外代理
   - RULE-SET,geolocation-!cn,国外代理
   
   # 最终兜底策略
@@ -210,11 +213,11 @@ rule-providers:
   direct_custom:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/direct_custom.mrs}
   
   # 国内直连域名
-  alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
-  bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
-  jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
-  tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
-  tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
+  # alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
+  # bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
+  # jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
+  # tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
+  # tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
 
   # 自建代理域名规则集
   proxy_custom:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/proxy_custom.mrs}
@@ -230,7 +233,7 @@ rule-providers:
   # Apple服务域名规则集 
   apple-cn:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.mrs}
   apple:                     {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs}
-  icloud@cn:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud@cn.mrs}
+  # icloud@cn:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud@cn.mrs}
   # Cloudflare服务域名规则集
   cloudflare-cn:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare@cn.mrs}
   cloudflare:                {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs}   
@@ -243,7 +246,7 @@ rule-providers:
   # Microsoft 服务域名规则集   
   microsoft-cn:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs}
   microsoft:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs}
-  onedrive:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs}
+  # onedrive:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs}
   
   # Facebook域名规则集 
   instagram:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.mrs}
@@ -259,24 +262,26 @@ rule-providers:
   # Media域名规则集
   spotify:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.mrs}
   netflix:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs}
-  disney:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs}
-  hbo:                       {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs}  
-  category-porn:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.mrs}
+  # disney:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs}
+  # hbo:                       {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs}  
+  # category-porn:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.mrs}
+  # category-media-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.mrs}
   category-media:            {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.mrs}
   
   # Game域名规则集 
-  nintendo-cn:               {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo@cn.mrs}  
-  nintendo:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs}  
+  # nintendo-cn:               {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo@cn.mrs}  
+  # nintendo:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.mrs}  
   steam-cn:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.mrs}
   steam:                     {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.mrs}
   playstation:               {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs}
-  xbox:                      {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.mrs}
-  category-games:            {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games.mrs}
-  
+  # xbox:                      {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.mrs}
+  category-games-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-cn.mrs}
+  category-games-!cn:        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-!cn.mrs}
   # Speed测试规则集
   speedtest:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.mrs}
   
   # External域名规则集 
+  gfw:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs}
   geolocation-!cn:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs}
   
   # 国内域名规则集 
@@ -289,6 +294,7 @@ rule-providers:
   # IP 地址规则集
   # 私有及保留 IP 网段
   private_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs}
+  
   # 国外IP地址规则集
   ai_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ai.mrs}
   apple_ip:                  {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/apple.mrs}
@@ -298,7 +304,9 @@ rule-providers:
   cloudflare_ip:             {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs}
   netflix_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs}
   facebook_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs}
+  
   # 中国大陆 IP 地址段
   cn_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs} 
+  
   # 广告相关 IP 地址段
   ad_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ad.mrs}
