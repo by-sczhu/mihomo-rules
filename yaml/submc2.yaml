@@ -113,6 +113,9 @@ rules:
   - RULE-SET,awavenue-ads,REJECT  
   - RULE-SET,category-ads-all,REJECT
   - RULE-SET,ad_ip,REJECT,no-resolve
+
+  # 屏蔽 UDP 443（QUIC）
+  - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
   
   # 自建代理域名服务
   - RULE-SET,proxy_custom,国外代理
@@ -123,9 +126,6 @@ rules:
   # - RULE-SET,tencent,DIRECT
   # - RULE-SET,bytedance,DIRECT
   # - RULE-SET,tracker,DIRECT  
-
-  # 屏蔽 UDP 443（QUIC）
-  # - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
   
   # GitHub 服务
   - RULE-SET,github,Github
@@ -137,7 +137,6 @@ rules:
   - RULE-SET,ai_ip,AI,no-resolve
   
   # Apple 服务
-  # - RULE-SET,icloud@cn,DIRECT
   - RULE-SET,apple-cn,DIRECT
   - RULE-SET,apple,Apple
   - RULE-SET,apple_ip,Apple,no-resolve
@@ -156,7 +155,6 @@ rules:
   # Microsoft 服务
   - RULE-SET,microsoft-cn,DIRECT
   - RULE-SET,microsoft,Microsoft
-  # - RULE-SET,onedrive,Microsoft
  
   # Social 服务
   - RULE-SET,telegram,Telegram
@@ -167,7 +165,6 @@ rules:
   - RULE-SET,twitter,Twitter
   - RULE-SET,twitter_ip,Twitter,no-resolve
   - RULE-SET,tiktok,Tiktok
-  - RULE-SET,whatsapp,Social
   - RULE-SET,category-social-media-!cn,Social
 
   # Media 服务
@@ -177,7 +174,7 @@ rules:
   - RULE-SET,disney,Disney
   - RULE-SET,hbo,HBO
   - RULE-SET,category-porn,Porn
-  - RULE-SET,category-media-cn,DIRECT    
+  # - RULE-SET,category-media-cn,DIRECT    
   - RULE-SET,category-media,Media
   
   # Game 服务
@@ -187,7 +184,7 @@ rules:
   - RULE-SET,steam,Steam
   # - RULE-SET,playstation,Playstation
   # - RULE-SET,xbox,Xbox
-  - RULE-SET,category-games-cn,DIRECT
+  # - RULE-SET,category-games-cn,DIRECT
   - RULE-SET,category-games-!cn,Game
 
   # Speedtest 服务
@@ -200,8 +197,9 @@ rules:
   - RULE-SET,cn_ip,DIRECT,no-resolve
 
   # 非中国大陆兜底策略
-  - RULE-SET,gfw,国外代理
+  # - RULE-SET,gfw,国外代理
   - RULE-SET,geolocation-!cn,国外代理
+  
   
   # 最终兜底策略
   - MATCH,漏网之鱼
@@ -233,21 +231,19 @@ rule-providers:
   # Apple服务域名规则集 
   apple-cn:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.mrs}
   apple:                     {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.mrs}
-  # icloud@cn:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud@cn.mrs}
   
   # Cloudflare服务域名规则集
   cloudflare-cn:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare@cn.mrs}
   cloudflare:                {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.mrs}   
   
   # Google服务域名规则集
-  youtube:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs}
   google-cn:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google@cn.mrs}
+  youtube:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs}
   google:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs}
   
   # Microsoft 服务域名规则集   
   microsoft-cn:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.mrs}
   microsoft:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs}
-  # onedrive:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs}
   
   # Facebook域名规则集 
   instagram:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.mrs}
@@ -257,7 +253,6 @@ rule-providers:
   telegram:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs}
   twitter:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.mrs}
   tiktok:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs}
-  whatsapp:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/whatsapp.mrs}
   category-social-media-!cn: {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-social-media-!cn.mrs}
   
   # Media域名规则集
@@ -266,7 +261,7 @@ rule-providers:
   disney:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs}
   hbo:                       {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs}  
   category-porn:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.mrs}
-  category-media-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.mrs}
+  # category-media-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media-cn.mrs}
   category-media:            {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-media.mrs}
   
   # Game域名规则集 
@@ -282,7 +277,7 @@ rule-providers:
   speedtest:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.mrs}
   
   # External域名规则集 
-  gfw:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs}
+  # gfw:                       {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gfw.mrs}
   geolocation-!cn:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs}
   
   # 国内域名规则集 
