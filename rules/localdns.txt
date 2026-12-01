@@ -143,6 +143,7 @@ domain:douban.com
 domain:doubaninfo.com
 domain:doubanio.com
 domain:mikanani.me
+domain:mb6.top
 # 9. 阿里云 CDN / 网盘
 domain:aliyuncdn.com
 domain:aliyuncdn.net
