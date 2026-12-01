@@ -4,6 +4,8 @@
 +.skk.moe
 +.zerx.dev
 +.biaozhuhero.com
++.todesk.com
++.oray.net
 
 # 2. 国内业务 API / 应用服务
 +.xingchiapi.com
