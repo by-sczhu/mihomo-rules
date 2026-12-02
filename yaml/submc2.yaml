@@ -28,7 +28,7 @@ proxy-providers:
   # 备用订阅源 - 备选优节点集合，使用时请修改
   BK: {<<: *BasePD, url: 'http://10.0.0.9:3001/h9bLFTTreH7DGqla6MV9/download/collection/BK', override: {additional-prefix: '[BK] '}}
 
-proxies:[]
+proxies: []
 
 proxy-groups:
   # 主要分组策略
