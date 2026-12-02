@@ -210,3 +210,43 @@ one.one.one.one
 +.oapi.dingtalk.com
 +.api.dingtalk.com
 +.open.feishu.cn
+
+# 16. 运营商一键登录
+id6.me
+open.e.189.cn
+hmrz.wo.cn
+nishub1.10010.com
+enrichgw.10010.com
+*.cmpassport.com
+*.wosms.cn
+
+# 17 金融/生活
+app.yinxiang.com
++.cmbchina.com
++.cmbimg.com
+*.pingan.com.cn
+*.10099.com.cn
+*.microdone.cn
+*.jegotrip.com.cn
+
+# 18 QQ/微信登录
+localhost.ptlogin2.qq.com
+localhost.sec.qq.com
+localhost.*.weixin.qq.com
+
+# 19 Apple 软件更新（国内 CDN）
+mesu.apple.com
+swscan.apple.com
+swdownload.apple.com
+swcdn.apple.com
+swdist.apple.com
+
+# 20 STUN 国内
++.stun.*.cn
++.stun.*.*.cn
++.stun.*.*.*.cn
++.stun.*.*.*.*.cn
+stun.*.cn
+stun.*.*.cn
+#Steam 国内 CDN
+alibaba.cdn.steampipe.steamcontent.com
