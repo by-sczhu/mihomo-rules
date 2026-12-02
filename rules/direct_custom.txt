@@ -248,5 +248,6 @@ swdist.apple.com
 +.stun.*.*.*.*.cn
 stun.*.cn
 stun.*.*.cn
-#Steam 国内 CDN
+
+# 21 Steam 国内 CDN
 alibaba.cdn.steampipe.steamcontent.com
