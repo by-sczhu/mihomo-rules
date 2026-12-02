@@ -44,3 +44,23 @@
 +.torrentleech.org
 +.uhdbits.org
 +.upxin.net
+
+# 5 连通性探测 / 工具
+cable.auth.com
+network-test.debian.org
+detectportal.firefox.com
+resolver1.opendns.com
+global.turn.twilio.com
+global.stun.twilio.com
+injections.adguard.org
+local.adguard.org
+proxy.golang.org
+shark007.net
+
+# 6 STUN
++.stun.*.*
++.stun.*.*.*
++.stun.*.*.*.*
++.stun.*.*.*.*.*
+stun.*.*
+stun.*.*.*
