@@ -16,8 +16,8 @@ rule-anchor:
   FilterOT: &FilterOT '^(?!.*(DIRECT|直接连接|美|港|坡|台|新|日|韩|奥|比|保|克罗地亚|塞|捷|丹|爱沙|芬|法|德|希|匈|爱尔|意|拉|立|卢|马其顿|荷|波|葡|罗|斯洛伐|斯洛文|西|瑞|英|🇭🇰|🇼🇸|🇹🇼|🇸🇬|🇯🇵|🇰🇷|🇺🇸|🇬🇧|🇦🇹|🇧🇪|🇨🇿|🇩🇰|🇫🇮|🇫🇷|🇩🇪|🇮🇪|🇮🇹|🇱🇹|🇱🇺|🇳🇱|🇵🇱|🇸🇪|HK|TW|SG|JP|KR|US|GB|CDG|FRA|AMS|MAD|BCN|FCO|MUC|BRU|HKG|TPE|TSA|KHH|SIN|XSP|NRT|HND|KIX|CTS|FUK|JFK|LAX|ORD|ATL|DFW|SFO|MIA|SEA|IAD|LHR|LGW))'
   FilterAL: &FilterAL '^(?!.*(DIRECT|直接连接|群|邀请|返利|循环|官网|客服|网站|网址|获取|订阅|流量|到期|机场|下次|版本|官址|备用|过期|已用|联系|邮箱|工单|贩卖|通知|倒卖|防止|国内|地址|频道|无法|说明|使用|提示|特别|访问|支持|教程|关注|更新|作者|加入|USE|USED|TOTAL|EXPIRE|EMAIL|Panel|Channel|Author))'
   # 策略组
-  BaseUT: &BaseUT {type: url-test, interval: 180, tolerance: 20, lazy: true, url: 'https://cp.cloudflare.com/generate_204', disable-udp: false, timeout: 3000, max-failed-times: 3, empty-fallback: REJECT, hidden: false}
-  BaseFB: &BaseFB {type: fallback, interval: 180, lazy: true, url: 'https://cp.cloudflare.com/generate_204', disable-udp: false, timeout: 3000, max-failed-times: 2, empty-fallback: REJECT, hidden: false}
+  BaseUT: &BaseUT {type: url-test, interval: 600, tolerance: 20, lazy: true, url: 'https://cp.cloudflare.com/generate_204', disable-udp: false, timeout: 2000, max-failed-times: 3, empty-fallback: REJECT, hidden: false}
+  BaseFB: &BaseFB {type: fallback, interval: 600, lazy: true, url: 'https://cp.cloudflare.com/generate_204', disable-udp: false, timeout: 2000, max-failed-times: 2, empty-fallback: REJECT, hidden: false}
   # 规则集
   DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
   IPcidrMrs: &IPcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
@@ -29,7 +29,6 @@ proxy-providers:
   BK: {<<: *BasePD, url: 'http://10.0.0.9:3001/h9bLFTTreH7DGqla6MV9/download/collection/BK', override: {additional-prefix: '[BK] '}}
 
 proxies:
-  - {name: 直连, type: direct, udp: true}
 
 proxy-groups:
   # 主要分组策略
@@ -115,7 +114,7 @@ rules:
   - RULE-SET,ad_ip,REJECT,no-resolve
 
   # 屏蔽 UDP 443（QUIC）
-  - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
+  # - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
   
   # 自建代理域名服务
   - RULE-SET,proxy_custom,国外代理
@@ -137,23 +136,23 @@ rules:
   - RULE-SET,ai_ip,AI,no-resolve
   
   # Apple 服务
-  - RULE-SET,apple-cn,DIRECT
+  - RULE-SET,apple-cn,国内直连
   - RULE-SET,apple,Apple
   - RULE-SET,apple_ip,Apple,no-resolve
   
   # Cloudflare 服务
-  - RULE-SET,cloudflare-cn,DIRECT
+  - RULE-SET,cloudflare-cn,国内直连
   - RULE-SET,cloudflare,Cloudflare
   - RULE-SET,cloudflare_ip,Cloudflare,no-resolve
   
   # Google / YouTube 服务
-  - RULE-SET,google-cn,DIRECT
+  - RULE-SET,google-cn,国内直连
   - RULE-SET,youtube,YouTube
   - RULE-SET,google,Google
   - RULE-SET,google_ip,Google,no-resolve
   
   # Microsoft 服务
-  - RULE-SET,microsoft-cn,DIRECT
+  - RULE-SET,microsoft-cn,国内直连
   - RULE-SET,microsoft,Microsoft
  
   # Social 服务
@@ -271,7 +270,7 @@ rule-providers:
   steam:                     {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.mrs}
   # playstation:               {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.mrs}
   # xbox:                      {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.mrs}
-  category-games-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-cn.mrs}
+  # category-games-cn:         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-cn.mrs}
   category-games-!cn:        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games-!cn.mrs}
   # Speed测试规则集
   speedtest:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.mrs}
