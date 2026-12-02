@@ -113,19 +113,19 @@ rules:
   - RULE-SET,category-ads-all,REJECT
   - RULE-SET,ad_ip,REJECT,no-resolve
 
+  # 国内服务
+  - RULE-SET,alibaba,DIRECT
+  - RULE-SET,jd,DIRECT
+  - RULE-SET,tencent,DIRECT
+  - RULE-SET,bytedance,DIRECT
+  - RULE-SET,tracker,DIRECT  
+  
   # 屏蔽 UDP 443（QUIC）
   # - AND,((RULE-SET,geolocation-!cn),(DST-PORT,443),(NETWORK,UDP)),REJECT  
   - AND,((NETWORK,udp),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
     
   # 自建代理域名服务
   - RULE-SET,proxy_custom,国外代理
-  
-  # 国内服务
-  # - RULE-SET,alibaba,DIRECT
-  # - RULE-SET,jd,DIRECT
-  # - RULE-SET,tencent,DIRECT
-  # - RULE-SET,bytedance,DIRECT
-  # - RULE-SET,tracker,DIRECT  
   
   # GitHub 服务
   - RULE-SET,github,Github
@@ -209,11 +209,11 @@ rule-providers:
   direct_custom:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/direct_custom.mrs}
   
   # 国内直连域名
-  # alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
-  # bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
-  # jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
-  # tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
-  # tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
+  alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
+  bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
+  jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
+  tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
+  tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
 
   # 自建代理域名规则集
   proxy_custom:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/proxy_custom.mrs}
