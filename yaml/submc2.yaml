@@ -114,11 +114,11 @@ rules:
   - RULE-SET,ad_ip,REJECT,no-resolve
 
   # 国内服务
-  - RULE-SET,alibaba,DIRECT
-  - RULE-SET,jd,DIRECT
-  - RULE-SET,tencent,DIRECT
-  - RULE-SET,bytedance,DIRECT
-  - RULE-SET,tracker,DIRECT  
+  # - RULE-SET,alibaba,DIRECT
+  # - RULE-SET,jd,DIRECT
+  # - RULE-SET,tencent,DIRECT
+  # - RULE-SET,bytedance,DIRECT
+  # - RULE-SET,tracker,DIRECT  
   
   # 屏蔽 UDP 443（QUIC）
   # - AND,((RULE-SET,geolocation-!cn),(DST-PORT,443),(NETWORK,UDP)),REJECT  
@@ -161,7 +161,7 @@ rules:
   - RULE-SET,telegram_ip,Telegram,no-resolve
   - RULE-SET,instagram,Instagram
   - RULE-SET,facebook,Facebook
-  - RULE-SET,facebook_ip,Facebook,no-resolve
+  # - RULE-SET,facebook_ip,Facebook,no-resolve
   - RULE-SET,twitter,Twitter
   - RULE-SET,twitter_ip,Twitter,no-resolve
   - RULE-SET,tiktok,Tiktok
@@ -170,7 +170,7 @@ rules:
   # Media 服务
   - RULE-SET,spotify,Spotify
   - RULE-SET,netflix,Netflix
-  - RULE-SET,netflix_ip,Netflix,no-resolve 
+  # - RULE-SET,netflix_ip,Netflix,no-resolve 
   - RULE-SET,disney,Disney
   - RULE-SET,hbo,HBO
   - RULE-SET,category-porn,Porn
@@ -209,11 +209,11 @@ rule-providers:
   direct_custom:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/direct_custom.mrs}
   
   # 国内直连域名
-  alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
-  bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
-  jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
-  tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
-  tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
+  # alibaba:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.mrs}
+  # bytedance:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.mrs}
+  # jd:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.mrs}
+  # tencent:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.mrs}
+  # tracker:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tracker.mrs}
 
   # 自建代理域名规则集
   proxy_custom:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/proxy_custom.mrs}
@@ -296,8 +296,8 @@ rule-providers:
   telegram_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/telegram.mrs}
   twitter_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/twitter.mrs}
   cloudflare_ip:             {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs}
-  netflix_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs}
-  facebook_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs}
+  # netflix_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs}
+  # facebook_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.mrs}
   
   # 中国大陆 IP 地址段
   cn_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs} 
