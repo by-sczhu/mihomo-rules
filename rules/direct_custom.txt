@@ -14,8 +14,6 @@
 +.snssdk.com
 
 # 3. Cloudflare 公共 DoH 服务入口
-+.cloudflare-dns.com
-one.one.one.one
 
 # 4. 国内 PT 综合 / 影视站
 +.0ff.cc
