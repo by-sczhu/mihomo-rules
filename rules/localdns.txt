@@ -142,6 +142,7 @@ domain:iyuu.com
 domain:douban.com
 domain:doubaninfo.com
 domain:doubanio.com
+domain:emby.media
 domain:mikanani.me
 domain:mb6.top
 # 9. 阿里云 CDN / 网盘
