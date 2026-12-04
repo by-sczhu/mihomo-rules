@@ -11,8 +11,7 @@ domain:ankaoxing.com
 domain:scaqjg.com
 domain:snssdk.com
 # 3. Cloudflare 公共 DoH 服务入口
-domain:cloudflare-dns.com
-full:one.one.one.one
+
 # 4. 国内 PT 综合 / 影视站
 domain:0ff.cc
 domain:1ptba.com
