@@ -111,46 +111,48 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
   
-  # 自建直连/PT域名服务
+  # 自定义直连规则
   - RULE-SET,direct_custom,DIRECT
   
   # 广告拦截服务
   - RULE-SET,awavenue-ads,REJECT  
   - RULE-SET,category-ads-all,REJECT
-  - RULE-SET,ad_ip,REJECT,no-resolve
-
-  # 国内服务
+  
+  # 国内专用服务
+  - RULE-SET,apple-cn,国内直连
+  - RULE-SET,cloudflare-cn,国内直连 
+  - RULE-SET,google-cn,国内直连
+  - RULE-SET,microsoft-cn,国内直连
+  - RULE-SET,steam-cn,国内直连
+  
+  # 国内域名直连
   - RULE-SET,cn,DIRECT
   
-  # 屏蔽 UDP 443（QUIC）
+  # 非 CN UDP/443 拦截（QUIC）
   - AND,((NETWORK,UDP),(DST-PORT,443),(RULE-SET,geolocation-!cn)),REJECT
  
-  # 自建代理域名服务
+  # 自定义代理规则
   - RULE-SET,proxy_custom,国外代理
-  
-  # AI 服务
-  - RULE-SET,openai,ChatGPT
-  - RULE-SET,category-ai-!cn,AI
 
   # GitHub 服务
   - RULE-SET,github,Github
   
+  # AI 服务
+  - RULE-SET,openai,ChatGPT
+  - RULE-SET,category-ai-!cn,AI
+  
   # Apple 服务
-  - RULE-SET,apple-cn,国内直连
   - RULE-SET,apple,Apple
   
   # Cloudflare 服务
-  - RULE-SET,cloudflare-cn,国内直连
   - RULE-SET,cloudflare,Cloudflare
   
   # Google / YouTube 服务
-  - RULE-SET,google-cn,国内直连
   - RULE-SET,gemini,Gemini
   - RULE-SET,youtube,YouTube
   - RULE-SET,google,Google
 
   # Microsoft 服务
-  - RULE-SET,microsoft-cn,国内直连
   - RULE-SET,microsoft,Microsoft
 
   # Meta(Instagram,Facebook) 服务
@@ -166,25 +168,25 @@ rules:
 
   # Media 服务
   - RULE-SET,spotify,Spotify
-  - RULE-SET,ndh,NDH
   - RULE-SET,category-porn,Porn
+  - RULE-SET,ndh,NDH
   - RULE-SET,category-media,Media
   
   # Game 服务
-  - RULE-SET,steam-cn,DIRECT
   - RULE-SET,steam,Steam
   - RULE-SET,category-games-!cn,Game
 
   # Speedtest 服务
   - RULE-SET,speedtest,Speedtest
 
-  # IP 服务
+  # IP 地址规则
+  - RULE-SET,ad_ip,REJECT,no-resolve
   - RULE-SET,apple_ip,Apple,no-resolve
   - RULE-SET,google_ip,Google,no-resolve
   - RULE-SET,telegram_ip,Telegram,no-resolve
   - RULE-SET,cn_ip,DIRECT,no-resolve
   
-  # 非中国大陆兜底策略
+  # 非中国大陆域名兜底
   - RULE-SET,geolocation-!cn,国外代理
 
   # 最终兜底策略
