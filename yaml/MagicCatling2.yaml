@@ -111,26 +111,26 @@ proxy-groups:
 
 
 rules:
-  # 设备直连：内网 / 特殊设备
+  # 设备直连：内网 / 特殊设备规则
   - SRC-IP-CIDR,10.0.0.2/32,DIRECT
   - RULE-SET,private,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
   
+  # 广告拦截规则
+  - RULE-SET,awavenue-ads,REJECT  
+  - RULE-SET,category-ads-all,REJECT 
+  
   # 自定义直连规则
   - RULE-SET,direct_custom,DIRECT
   
-  # 广告拦截服务
-  - RULE-SET,awavenue-ads,REJECT  
-  - RULE-SET,category-ads-all,REJECT
-  
-  # 国内专用服务
+  # 国内专用规则
   - RULE-SET,apple-cn,国内直连
   - RULE-SET,cloudflare-cn,国内直连 
   - RULE-SET,google-cn,国内直连
   - RULE-SET,microsoft-cn,国内直连
   - RULE-SET,steam-cn,国内直连
   
-  # 国内域名直连
+  # 国内域名直连服务
   - RULE-SET,cn,DIRECT
   
   # 非 CN UDP/443 拦截（QUIC）
@@ -185,12 +185,15 @@ rules:
   - RULE-SET,speedtest,Speedtest
 
   # IP 地址规则
-  - RULE-SET,ad_ip,REJECT,no-resolve
-  - RULE-SET,apple_ip,Apple,no-resolve
+  - RULE-SET,ad_ip,REJECT,no-resolve  
+  - RULE-SET,cn_ip,DIRECT,no-resolve
+  - RULE-SET,ai_ip,AI,no-resolve
+  - RULE-SET,apple_ip,Apple,no-resolve 
+  - RULE-SET,cloudflare,Cloudflare,no-resolve
   - RULE-SET,google_ip,Google,no-resolve
   - RULE-SET,telegram_ip,Telegram,no-resolve
-  - RULE-SET,cn_ip,DIRECT,no-resolve
-  
+  - RULE-SET,twitter_ip,Twitter,no-resolve
+
   # 非中国大陆域名兜底
   - RULE-SET,geolocation-!cn,国外代理
 
@@ -200,6 +203,11 @@ rules:
 rule-providers:
   # 内网规则集
   private:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs}
+
+  # 广告类别域名
+  awavenue-ads:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs}
+  category-ads-all:          {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs}
+  
   # 自建直连/PT域名规则集
   direct_custom:             {<<: *DomainMrs, url: https://raw.githubusercontent.com/by-sczhu/mihomo-rules/main/rules/direct_custom.mrs}
   
@@ -261,22 +269,24 @@ rule-providers:
   
   # 国内域名规则集 
   cn:                        {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs}
- 
-  # 广告类别域名
-  awavenue-ads:              {<<: *DomainMrs, url: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.mrs}
-  category-ads-all:          {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.mrs}
   
   # IP 地址规则集
   # 私有及保留 IP 网段
   private_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.mrs}
-  
-  # 国外IP地址规则集
-  apple_ip:                  {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/apple.mrs}
-  google_ip:                 {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs}
-  telegram_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/telegram.mrs}
-  
-  # 中国大陆 IP 地址段
-  cn_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs} 
-  
+
   # 广告相关 IP 地址段
   ad_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ad.mrs}
+
+  # 中国大陆 IP 地址段
+  cn_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs}
+  
+  # 国外IP地址规则集
+  ai_ip:                     {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/ai.mrs}
+  apple_ip:                  {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/apple.mrs}
+  cloudflare_ip:             {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.mrs}
+  google_ip:                 {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs}
+  telegram_ip:               {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs}
+  twitter_ip:                {<<: *IPcidrMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.mrs.mrs}
+  
+  
+
