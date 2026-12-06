@@ -13,7 +13,11 @@
 +.scaqjg.com
 +.snssdk.com
 
-# 3. Cloudflare 公共 DoH 服务入口
+# 3. Nvidia 服务
++.geforce.cn
++.gputechconf.cn
++.nvidia.cn
+cn.download.nvidia.com
 
 # 4. 国内 PT 综合 / 影视站
 +.0ff.cc
