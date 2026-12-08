@@ -244,12 +244,12 @@ swcdn.apple.com
 swdist.apple.com
 
 # 20 STUN 国内
-+.stun.*.cn
-+.stun.*.*.cn
-+.stun.*.*.*.cn
-+.stun.*.*.*.*.cn
-stun.*.cn
-stun.*.*.cn
++.stun.*
++.stun.*.*
++.stun.*.*.*
++.stun.*.*.*.*
++.stun.*.*.*.*.*
++.stun.*.*.*.*.*.*
 
 # 21 Steam 国内 CDN
 alibaba.cdn.steampipe.steamcontent.com
