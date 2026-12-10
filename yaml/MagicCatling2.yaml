@@ -61,11 +61,11 @@ proxy-groups:
 
   # ==================== 分组策略组 ====================
   # AI服务策略
-  - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Siri.png} 
+  - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png} 
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
 
   # Google服务策略
-  - {name: Antigravity,  <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
+  - {name: Claude,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Claude.png}
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
@@ -154,7 +154,7 @@ rules:
   - RULE-SET,github,Github
   
   # AI 服务
-  - RULE-SET,antigravity,Antigravity
+  - RULE-SET,claude,Claude
   - RULE-SET,gemini,Gemini
   - RULE-SET,openai,ChatGPT
   - RULE-SET,category-ai-!cn,AI
@@ -237,7 +237,7 @@ rule-providers:
   github:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs}
   
   # AI 域名规则集
-  antigravity:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs}
+  claude:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs}
   openai:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs}
   category-ai-!cn:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs}
   
