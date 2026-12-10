@@ -65,6 +65,7 @@ proxy-groups:
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
 
   # Google服务策略
+  - {name: Antigravity,  <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
@@ -85,12 +86,15 @@ proxy-groups:
   - {name: Meta,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
   
    # X 服务策略  
-  - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png} 
+  - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
+  
+  # Discord 服务策略   
+  - {name: Discord,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Discord.png}
   
   # Social服务策略  
-  - {name: Telegram,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Telegram_X.png}
+  - {name: Telegram,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Telegram_Y.png}
   - {name: Tiktok,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/TikTok.png}
-  - {name: Social,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Discord.png}
+  - {name: Social,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/JOOX.png}
   
   # Media流媒体策略
   - {name: Spotify,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Spotify.png}
@@ -150,8 +154,9 @@ rules:
   - RULE-SET,github,Github
   
   # AI 服务
-  - RULE-SET,openai,ChatGPT
+  - RULE-SET,anthropic,Anthropic
   - RULE-SET,gemini,Gemini
+  - RULE-SET,openai,ChatGPT
   - RULE-SET,category-ai-!cn,AI
   
   # Apple 服务
@@ -172,6 +177,9 @@ rules:
    
   # X 服务
   - RULE-SET,x,Twitter
+  
+  # Discord 服务
+  - RULE-SET,discord,Discord
   
   # Social 服务
   - RULE-SET,telegram,Telegram
@@ -229,6 +237,7 @@ rule-providers:
   github:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs}
   
   # AI 域名规则集
+  anthropic:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs}
   openai:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs}
   category-ai-!cn:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs}
   
@@ -255,6 +264,9 @@ rule-providers:
   
   # X 域名规则集
   x:                         {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.mrs}
+
+  # Discord 域名规则集
+  discord:                   {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.mrs}
   
   # Social 域名规则集
   telegram:                  {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs}
