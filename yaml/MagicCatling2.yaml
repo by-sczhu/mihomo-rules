@@ -88,7 +88,7 @@ proxy-groups:
    # X 服务策略  
   - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
   
-  #  服务策略   
+  # Discord 服务策略   
   - {name: Discord,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Discord.png}
   
   # Social服务策略  
