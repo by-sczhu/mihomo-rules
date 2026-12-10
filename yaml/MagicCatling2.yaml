@@ -88,7 +88,7 @@ proxy-groups:
    # X 服务策略  
   - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
   
-  # Discord 服务策略   
+  #  服务策略   
   - {name: Discord,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Discord.png}
   
   # Social服务策略  
@@ -154,7 +154,7 @@ rules:
   - RULE-SET,github,Github
   
   # AI 服务
-  - RULE-SET,anthropic,Anthropic
+  - RULE-SET,antigravity,Antigravity
   - RULE-SET,gemini,Gemini
   - RULE-SET,openai,ChatGPT
   - RULE-SET,category-ai-!cn,AI
@@ -237,7 +237,7 @@ rule-providers:
   github:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs}
   
   # AI 域名规则集
-  anthropic:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs}
+  antigravity:                 {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.mrs}
   openai:                    {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.mrs}
   category-ai-!cn:           {<<: *DomainMrs, url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs}
   
