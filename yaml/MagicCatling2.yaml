@@ -63,53 +63,52 @@ proxy-groups:
   - {name: 漏网之鱼,      <<: *SelectFN, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Final.png}
 
   # ==================== 分组策略组 ====================
-  # AI服务策略
+  # AI 服务策略
   - {name: Claude,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Claude.png}
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
+  # Meta 服务策略 
+  - {name: Meta,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
   - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
   
-  # Google服务策略
+  # Google 服务策略
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
 
-  # Github服务策略
+  # Github 服务策略
   - {name: Github,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/GitHub.png}
   
-  # Apple服务策略
+  # Apple 服务策略
   - {name: Apple,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Apple.png}
   
-  # Cloudflare服务策略
+  # Cloudflare 服务策略
   - {name: Cloudflare,   <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Cloudflare.png}
   
-  # Microsoft服务策略
+  # Microsoft 服务策略
   - {name: Microsoft,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Microsoft.png}
 
-  # Meta服务策略 
-  - {name: Meta,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
-  
    # X 服务策略  
   - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
   
   # Discord 服务策略   
   - {name: Discord,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Discord.png}
   
-  # Social服务策略  
-  - {name: Telegram,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Telegram_Y.png}
+  # Social 服务策略  
+  - {name: Telegram,     <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Telegram.png}
   - {name: Tiktok,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/TikTok.png}
   - {name: Social,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/JOOX.png}
   
-  # Media流媒体策略
+  # Media 流媒体策略
   - {name: Spotify,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Spotify.png}
   - {name: NDH,          <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/HBO_Max.png}
   - {name: Porn,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Pornhub.png}
   - {name: Media,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Streaming.png}
   
-  # Game服务策略
+  # Game 服务策略
   - {name: Steam,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Steam.png}
   - {name: Game,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/PlayStation.png}
   
-  # Speedtest服务策略
+  # Speedtest 服务策略
   - {name: Speedtest,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Speedtest.png}
 
   # ==================== 地区策略组 ====================
