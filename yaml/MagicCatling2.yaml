@@ -45,8 +45,11 @@ proxy-groups:
   # 主要分组策略
   - {name: 默认代理,      <<: *SelectFB, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Proxy.png}
 
-  # 故转/AI故转分组策略
+  # 故转分组策略
   - {name: 故障转移,      <<: *BaseFB, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
+  
+  # AI 分组策略  
+  - {name: AI手动,        type: select, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Round_Robin_1.png}
 
   # 节点手动/自动选择策略
   - {name: 手动选择,      type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Round_Robin_1.png}
@@ -61,12 +64,12 @@ proxy-groups:
 
   # ==================== 分组策略组 ====================
   # AI服务策略
-  - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png} 
-  - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
-
-  # Google服务策略
   - {name: Claude,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Claude.png}
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
+  - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
+  - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
+  
+  # Google服务策略
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
 
