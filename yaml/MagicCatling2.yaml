@@ -128,13 +128,19 @@ rules:
   - SRC-IP-CIDR,10.0.0.2/32,DIRECT
   - RULE-SET,private,DIRECT
   - RULE-SET,private_ip,DIRECT,no-resolve
-  
+
   # 广告拦截规则
   - RULE-SET,awavenue-ads,REJECT  
   - RULE-SET,category-ads-all,REJECT 
   
+  # 保留原有 QUIC 拦截范围：非 CN 的 UDP/443；CN 重叠域名继续豁免
+  - AND,((NETWORK,UDP),(DST-PORT,443),(RULE-SET,geolocation-!cn),(NOT,((RULE-SET,cn)))),REJECT 
+  
   # 自定义直连规则
   - RULE-SET,direct_custom,DIRECT
+  
+  # 自定义代理规则
+  - RULE-SET,proxy_custom,国外代理
   
   # 国内专用规则
   - RULE-SET,apple-cn,国内直连
@@ -143,62 +149,56 @@ rules:
   - RULE-SET,microsoft-cn,国内直连
   - RULE-SET,steam-cn,国内直连
   
-  # 保留原有 QUIC 拦截范围：非 CN 的 UDP/443；CN 重叠域名继续豁免
-  - AND,((NETWORK,UDP),(DST-PORT,443),(RULE-SET,geolocation-!cn),(NOT,((RULE-SET,cn)))),REJECT
-
-  # 自定义代理优先于通用 CN；内网、自定义直连和厂商国内规则仍优先
-  - RULE-SET,proxy_custom,国外代理
-
-  # 国内域名直连服务
+  # 国内域名直连规则
   - RULE-SET,cn,DIRECT
 
-  # GitHub 服务
+  # GitHub 服务规则
   - RULE-SET,github,Github
   
-  # AI 服务
+  # AI 服务规则
   - RULE-SET,claude,Claude
   - RULE-SET,gemini,Gemini
   - RULE-SET,openai,ChatGPT
   - RULE-SET,category-ai-!cn,AI
   
-  # Apple 服务
+  # Apple 服务规则
   - RULE-SET,apple,Apple
   
-  # Cloudflare 服务
+  # Cloudflare 服务规则
   - RULE-SET,cloudflare,Cloudflare
   
-  # Google / YouTube 服务
+  # Google / YouTube 服务规则
   - RULE-SET,youtube,YouTube
   - RULE-SET,google,Google
 
-  # Microsoft 服务
+  # Microsoft 服务规则
   - RULE-SET,microsoft,Microsoft
 
-  # Meta(Instagram,Facebook) 服务
+  # Meta(Instagram,Facebook) 服务规则
   - RULE-SET,meta,Meta
    
-  # X 服务
+  # X 服务规则
   - RULE-SET,x,Twitter
   
-  # Discord 服务
+  # Discord 服务规则
   - RULE-SET,discord,Discord
   
-  # Social 服务
+  # Social 服务规则
   - RULE-SET,telegram,Telegram
   - RULE-SET,tiktok,Tiktok
   - RULE-SET,category-social-media-!cn,Social
 
-  # Game 服务
+  # Game 服务规则
   - RULE-SET,steam,Steam
   - RULE-SET,category-games-!cn,Game
 
-  # Media 服务
+  # Media 服务规则
   - RULE-SET,spotify,Spotify
   - RULE-SET,category-porn,Porn
   - RULE-SET,category-entertainment,NDH
   - RULE-SET,category-media,Media
 
-  # Speedtest 服务
+  # Speedtest 服务规则
   - RULE-SET,speedtest,Speedtest
 
   # IP 广告地址规则
