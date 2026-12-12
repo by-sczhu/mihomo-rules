@@ -282,27 +282,28 @@ domain:api.dingtalk.com
 domain:open.feishu.cn
 
 # 17. 运营商一键登录
-id6.me
-open.e.189.cn
-hmrz.wo.cn
-nishub1.10010.com
-enrichgw.10010.com
-*.cmpassport.com
-*.wosms.cn
+domain:id6.me
+domain:open.e.189.cn
+domain:hmrz.wo.cn
+domain:nishub1.10010.com
+domain:enrichgw.10010.com
+domain:cmpassport.com
+domain:wosms.cn
 
 # 18. 金融/生活
-app.yinxiang.com
+domain:yinxiang.com
 domain:cmbchina.com
 domain:cmbimg.com
-*.pingan.com.cn
-*.10099.com.cn
-*.microdone.cn
-*.jegotrip.com.cn
+domain:pingan.com.cn
+domain:10099.com.cn
+domain:microdone.cn
+domain:jegotrip.com.cn
 
 # 19. QQ/微信登录
-localhost.ptlogin2.qq.com
-localhost.sec.qq.com
-localhost.*.weixin.qq.com
+domain:ptlogin2.qq.com
+domain:sec.qq.com
+domain:qq.com
+domain:weixin.qq.com
 
 # 20. Apple 软件更新（国内 CDN）
 mesu.apple.com
