@@ -265,29 +265,29 @@ cn.download.nvidia.com
 +.time.edu.cn
 +.time.cloudflare.com
 
-# 15. 国内推送服务
-+.getui.com
-+.getui.net
-+.igexin.com
-+.gepush.com
-+.mobileservice.cn
-+.pushplus.plus
-+.wxpusher.com
-
-# 16. 企业 / 办公推送 Webhook
-+.qyapi.weixin.qq.com
-+.oapi.dingtalk.com
-+.api.dingtalk.com
-+.open.feishu.cn
-
 # 17. 运营商一键登录
-id6.me
-open.e.189.cn
-hmrz.wo.cn
-nishub1.10010.com
-enrichgw.10010.com
-*.cmpassport.com
-*.wosms.cn
++.id6.me
++.open.e.189.cn
++.hmrz.wo.cn
++.nishub1.10010.com
++.enrichgw.10010.com
++.cmpassport.com
++.wosms.cn
+
+# 18. 金融/生活
++.yinxiang.com
++.cmbchina.com
++.cmbimg.com
++.pingan.com.cn
++.10099.com.cn
++.microdone.cn
++.jegotrip.com.cn
+
+# 19. QQ/微信登录
++.ptlogin2.qq.com
++.sec.qq.com
++.qq.com
++.weixin.qq.com
 
 # 18. 金融/生活
 app.yinxiang.com
