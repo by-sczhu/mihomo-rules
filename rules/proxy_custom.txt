@@ -1,11 +1,36 @@
 # 1. 路由器 / 固件 / 网络相关
 +.asuswrt-merlin.net
++.asuswrt-merlin.ng
++.asuswrt.net
++.asus.com
++.asus.com.cn
++.openwrt.org
++.dd-wrt.com
++.tp-link.com
++.tplink.com.cn
++.netgear.com
++.linksys.com
++.ubnt.com
++.ui.com
++.mikrotik.com
++.synology.com
++.qnap.com
 +.googleapis.cn
++.googleapis.com
 
 # 2. Docker 镜像 / 容器服务
 +.dockerproxy.com
 +.dockerproxy.net
 +.docker.io
++.docker.com
++.docker-cn.com
++.daocloud.io
++.quay.io
++.gcr.io
++.registry.k8s.io
++.ghcr.io
++.docker.elastic.co
++.mirror.ccs.tencentyun.com
 
 # 3. 其他代理 / 网络服务
 +.kejiwanjia.net
@@ -31,7 +56,6 @@
 +.cinemaz.to
 +.exoticaz.to
 +.filelist.io
-+.hdupt.com
 +.ianon.app
 +.iptorrents.com
 +.itzmx.com
@@ -43,25 +67,48 @@
 +.passthepopcorn.me
 +.privatehd.to
 +.torrentleech.org
-+.uhdbits.org
-+.upxin.net
 
 # 5 连通性探测 / 工具
-cable.auth.com
-network-test.debian.org
-detectportal.firefox.com
-resolver1.opendns.com
-global.turn.twilio.com
-global.stun.twilio.com
-injections.adguard.org
-local.adguard.org
-proxy.golang.org
-shark007.net
++.cable.auth.com
++.network-test.debian.org
++.detectportal.firefox.com
++.resolver1.opendns.com
++.resolver2.opendns.com
++.dns.google
++.cloudflare-dns.com
++.connectivitycheck.gstatic.com
++.connectivitycheck.googlezip.net
++.clients2.google.com
++.clients3.google.com
++.clients4.google.com
++.captive.apple.com
++.www.msftconnecttest.com
++.dns.msftncsi.com
++.nmcheck.gnome.org
++.ipinfo.io
++.ifconfig.me
++.icanhazip.com
++.api.ipify.org
++.speedtest.net
++.fast.com
++.global.turn.twilio.com
++.global.stun.twilio.com
++.injections.adguard.org
++.local.adguard.org
++.proxy.golang.org
++.shark007.net
 
 # 6 STUN
 +.stun.*.*
 +.stun.*.*.*
 +.stun.*.*.*.*
 +.stun.*.*.*.*.*
++.stun.*.*.*.*.*.*
++.stun.*.*.*.*.*.*.*
++.turn.*.*
++.turn.*.*.*
++.stun1.l.google.com
++.stun2.l.google.com
++.stun3.l.google.com
++.stun4.l.google.com
 stun.*.*
-stun.*.*.*
