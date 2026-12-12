@@ -1,5 +1,6 @@
 # 1. 自建及个性化服务
 +.asusgo.com
++.openos.org
 +.skk.moe
 +.zerx.dev
 +.biaozhuhero.com
@@ -7,7 +8,6 @@
 +.oray.net
 
 # 2. 加密 DNS / HTTPDNS
-# 只后缀解析服务器本身。应用仍可自行解析并绕过 fake-ip。
 +.aedns.weixin.qq.com
 +.apidns.kwd.inkuai.com
 +.dns.alidns.com
@@ -53,6 +53,7 @@
 +.httpdns.ocloud.heytapmobi.com
 +.httpdns.ocloud.oppomobile.com
 +.httpdns.platform.dbankcloud.cn
+
 # 华为 .com 解析，可能在境外
 +.httpdns.platform.dbankcloud.com
 +.httpdns.pro
@@ -72,6 +73,7 @@
 +.ocloud-httpdns-cn.heytapmobi.com
 +.resolver.gslb.mi-idc.com
 +.resolver.mi.xiaomi.com
+
 # 全球节点，会被国内 DNS 解析并直连
 +.resolver.msg.global.xiaomi.net
 +.resolver.msg.xiaomi.net
@@ -265,6 +267,21 @@ cn.download.nvidia.com
 +.time.edu.cn
 +.time.cloudflare.com
 
+# 15. 国内推送服务
++.getui.com
++.getui.net
++.igexin.com
++.gepush.com
++.mobileservice.cn
++.pushplus.plus
++.wxpusher.com
+
+# 16. 企业 / 办公推送 Webhook
++.qyapi.weixin.qq.com
++.oapi.dingtalk.com
++.api.dingtalk.com
++.open.feishu.cn
+
 # 17. 运营商一键登录
 +.id6.me
 +.open.e.189.cn
@@ -275,7 +292,7 @@ cn.download.nvidia.com
 +.wosms.cn
 
 # 18. 金融/生活
-+.yinxiang.com
+app.yinxiang.com
 +.cmbchina.com
 +.cmbimg.com
 +.pingan.com.cn
@@ -288,20 +305,6 @@ cn.download.nvidia.com
 +.sec.qq.com
 +.qq.com
 +.weixin.qq.com
-
-# 18. 金融/生活
-app.yinxiang.com
-+.cmbchina.com
-+.cmbimg.com
-*.pingan.com.cn
-*.10099.com.cn
-*.microdone.cn
-*.jegotrip.com.cn
-
-# 19. QQ/微信登录
-localhost.ptlogin2.qq.com
-localhost.sec.qq.com
-localhost.*.weixin.qq.com
 
 # 20. Apple 软件更新（国内 CDN）
 mesu.apple.com
@@ -321,8 +324,9 @@ swdist.apple.com
 # 22. Steam 国内 CDN
 alibaba.cdn.steampipe.steamcontent.com
 
-# 23. PCDN
-# 厂商整域。节点都在子域上，用后缀。
+# 23. PCDN 节点
+
+# 厂商节点都在子域上，用后缀。
 +.bsccdn.net
 +.ietheivaicai.com
 +.kuiniuca.com
@@ -333,6 +337,7 @@ alibaba.cdn.steampipe.steamcontent.com
 +.szbdyd.com
 +.uhabo.com
 +.xycdn.com
+
 # 具体主机。只后缀该主机，不带父域。
 +.dyp2p-ali.douyucdn.cn
 +.dyp2p-hw.douyucdn.cn
@@ -354,55 +359,3 @@ alibaba.cdn.steampipe.steamcontent.com
 +.stun.douyucdn.cn
 +.stun.hitv.com
 +.stun1.douyucdn.cn
-
-# 22. IoT 物联网设备云
-+.miwifi.com
-+.io.mi.com
-+.miot-spec.org
-+.miwifi.com
-+.i.mi.com
-+.xiaomixiaoai.com
-+.xiaoaiassist.com
-+.xiaoaiscan.net
-+.xiaoaisound.com
-+.myhuaweicloud.com
-+.hicloud.com
-+.tuya.com
-+.tuya-inc.com
-+.tuyaopen.com
-+.aliyuncs.com
-+.tencentdevices.com
-+.iotvideo.qcloud.com
-+.iotvideo.tencentcs.com
-+.myqcloud.com
-+.tencentcos.cn
-+.tplinkcloud.com
-+.tplinknbu.com
-+.tplinkcloud.com.cn
-+.ezviz.com
-+.ezvizlife.com
-+.ys7.com
-+.hik-connect.com
-+.hik-online.com
-+.dvrdns.org
-+.hikvision.com
-+.heclouds.com
-+.ctwing.cn
-+.ctwing.com
-+.10646.cn
-+.cucciot.com
-+.aqara.com
-+.yeelight.com
-+.orvibo.com
-+.roborock.com
-+.dreame.tech
-+.viomi.com
-+.imou.com
-+.dahuatech.com
-+.uniview.com
-+.tiandy.com
-+.360.cn
-+.qihoo.com
-+.zte.com.cn
-+.netgear.com
-+.asuscomm.com
