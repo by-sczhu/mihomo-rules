@@ -8,7 +8,6 @@ domain:todesk.com
 domain:oray.net
 
 # 2. 加密 DNS / HTTPDNS
-# 只后缀解析服务器本身。应用仍可自行解析并绕过 fake-ip。
 domain:aedns.weixin.qq.com
 domain:apidns.kwd.inkuai.com
 domain:dns.alidns.com
@@ -54,6 +53,7 @@ domain:httpdns.n.shifen.com
 domain:httpdns.ocloud.heytapmobi.com
 domain:httpdns.ocloud.oppomobile.com
 domain:httpdns.platform.dbankcloud.cn
+
 # 华为 .com 解析，可能在境外
 domain:httpdns.platform.dbankcloud.com
 domain:httpdns.pro
@@ -73,6 +73,7 @@ domain:httpsdns.baidu.com
 domain:ocloud-httpdns-cn.heytapmobi.com
 domain:resolver.gslb.mi-idc.com
 domain:resolver.mi.xiaomi.com
+
 # 全球节点，会被国内 DNS 解析并直连
 domain:resolver.msg.global.xiaomi.net
 domain:resolver.msg.xiaomi.net
@@ -291,7 +292,7 @@ domain:cmpassport.com
 domain:wosms.cn
 
 # 18. 金融/生活
-domain:yinxiang.com
+app.yinxiang.com
 domain:cmbchina.com
 domain:cmbimg.com
 domain:pingan.com.cn
@@ -323,8 +324,9 @@ domain:stun.*.*.*.*.*.*
 # 22. Steam 国内 CDN
 alibaba.cdn.steampipe.steamcontent.com
 
-# 23. PCDN
-# 厂商整域。节点都在子域上，用后缀。
+# 23. PCDN 节点
+
+# 厂商节点都在子域上，用后缀。
 domain:bsccdn.net
 domain:ietheivaicai.com
 domain:kuiniuca.com
@@ -335,6 +337,7 @@ domain:saxysec.com
 domain:szbdyd.com
 domain:uhabo.com
 domain:xycdn.com
+
 # 具体主机。只后缀该主机，不带父域。
 domain:dyp2p-ali.douyucdn.cn
 domain:dyp2p-hw.douyucdn.cn
@@ -356,55 +359,3 @@ domain:pcdn.yximgs.com
 domain:stun.douyucdn.cn
 domain:stun.hitv.com
 domain:stun1.douyucdn.cn
-
-# 22. IoT 物联网设备云
-domain:miwifi.com
-domain:io.mi.com
-domain:miot-spec.org
-domain:miwifi.com
-domain:i.mi.com
-domain:xiaomixiaoai.com
-domain:xiaoaiassist.com
-domain:xiaoaiscan.net
-domain:xiaoaisound.com
-domain:myhuaweicloud.com
-domain:hicloud.com
-domain:tuya.com
-domain:tuya-inc.com
-domain:tuyaopen.com
-domain:aliyuncs.com
-domain:tencentdevices.com
-domain:iotvideo.qcloud.com
-domain:iotvideo.tencentcs.com
-domain:myqcloud.com
-domain:tencentcos.cn
-domain:tplinkcloud.com
-domain:tplinknbu.com
-domain:tplinkcloud.com.cn
-domain:ezviz.com
-domain:ezvizlife.com
-domain:ys7.com
-domain:hik-connect.com
-domain:hik-online.com
-domain:dvrdns.org
-domain:hikvision.com
-domain:heclouds.com
-domain:ctwing.cn
-domain:ctwing.com
-domain:10646.cn
-domain:cucciot.com
-domain:aqara.com
-domain:yeelight.com
-domain:orvibo.com
-domain:roborock.com
-domain:dreame.tech
-domain:viomi.com
-domain:imou.com
-domain:dahuatech.com
-domain:uniview.com
-domain:tiandy.com
-domain:360.cn
-domain:qihoo.com
-domain:zte.com.cn
-domain:netgear.com
-domain:asuscomm.com
