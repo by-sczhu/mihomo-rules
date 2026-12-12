@@ -1,5 +1,6 @@
 # 1. 路由器 / 固件 / 网络相关
 +.asuswrt-merlin.net
++.googleapis.cn
 
 # 2. Docker 镜像 / 容器服务
 +.dockerproxy.com
