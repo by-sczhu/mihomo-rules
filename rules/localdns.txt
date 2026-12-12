@@ -3,16 +3,95 @@ domain:asusgo.com
 domain:openos.org
 domain:skk.moe
 domain:zerx.dev
+domain:biaozhuhero.com
 domain:todesk.com
 domain:oray.net
-# 2. 国内业务 API / 应用服务
+
+# 2. 加密 DNS / HTTPDNS
+# 只后缀解析服务器本身。应用仍可自行解析并绕过 fake-ip。
+domain:aedns.weixin.qq.com
+domain:apidns.kwd.inkuai.com
+domain:dns.alidns.com
+domain:dns.iqiyi.com
+domain:dns.jd.com
+domain:dns.jd.com.gslb.qianxun.com
+domain:dns.qiyipic.iqiyi.com
+domain:dns.qq.com
+domain:dns.weibo.cn
+domain:dns.weixin.qq.com
+domain:doh.iqiyi.com
+domain:doh.jd.com
+domain:doh.ptqy.gitv.tv
+domain:dotserver.douyucdn.cn
+domain:hdns.ksyun.com
+domain:httpdns-api.aliyuncs.com
+domain:httpdns-browser.platform.dbankcloud.cn
+domain:httpdns-platform-dbankcloud-com-drcn.wec.dbankedge.cn
+domain:httpdns-sc.aliyuncs.com
+domain:httpdns-sdk.n.netease.com
+domain:httpdns.alicdn.com
+domain:httpdns.aliyuncs.com
+domain:httpdns.baidu.com
+domain:httpdns.baidubce.com
+domain:httpdns.bcelive.com
+domain:httpdns.bilivideo.com
+domain:httpdns.browser.miui.com
+domain:httpdns.c.163.com
+domain:httpdns.c.cdnhwc2.com
+domain:httpdns.calorietech.com
+domain:httpdns.cctv.com
+domain:httpdns.danuoyi.tbcache.com
+domain:httpdns.gslb.yy.com
+domain:httpdns.huaweicloud.com
+domain:httpdns.immomo.com
+domain:httpdns.kg.qq.com
+domain:httpdns.kwd.inkuai.com
+domain:httpdns.meituan.com
+domain:httpdns.music.163.com
+domain:httpdns.music.ntes53.netease.com
+domain:httpdns.n.netease.com
+domain:httpdns.n.shifen.com
+domain:httpdns.ocloud.heytapmobi.com
+domain:httpdns.ocloud.oppomobile.com
+domain:httpdns.platform.dbankcloud.cn
+# 华为 .com 解析，可能在境外
+domain:httpdns.platform.dbankcloud.com
+domain:httpdns.pro
+domain:httpdns.push.heytapmobi.com
+domain:httpdns.push.oppomobile.com
+domain:httpdns.tantanapp.com
+domain:httpdns.volcengineapi.com
+domain:httpdns.yunxindns.com
+domain:httpdns.yunxinfw.com
+domain:httpdns.zhihu.com
+domain:httpdns.zybang.com
+domain:httpdns1.cc.cdnhwc5.com
+domain:httpdnsmultiapi.meituan.com
+domain:httpdnsmultiapivip.meituan.com
+domain:httpdnsvip.meituan.com
+domain:httpsdns.baidu.com
+domain:ocloud-httpdns-cn.heytapmobi.com
+domain:resolver.gslb.mi-idc.com
+domain:resolver.mi.xiaomi.com
+# 全球节点，会被国内 DNS 解析并直连
+domain:resolver.msg.global.xiaomi.net
+domain:resolver.msg.xiaomi.net
+domain:union-httpdns.gslb.yy.com
+domain:yuyin-httpdns.gslb.yy.com
+
+# 3. 国内业务 API / 应用服务
 domain:xingchiapi.com
 domain:ankaoxing.com
 domain:scaqjg.com
 domain:snssdk.com
-# 3. Cloudflare 公共 DoH 服务入口
 
-# 4. 国内 PT 综合 / 影视站
+# 4. Nvidia 服务
+domain:geforce.cn
+domain:gputechconf.cn
+domain:nvidia.cn
+cn.download.nvidia.com
+
+# 5. 国内 PT 综合 / 影视站
 domain:0ff.cc
 domain:1ptba.com
 domain:52pt.site
@@ -97,13 +176,13 @@ domain:soulvoice.club
 domain:springsunday.net
 domain:totheglory.im
 domain:ubits.club
-domain:u2.dmhy.org
 domain:ultrahd.net
 domain:wintersakura.net
 domain:xingtan.one
 domain:zhuque.in
 domain:zmpt.cc
-# 5. 高校 PT 站点
+
+# 6. 高校 PT 站点
 domain:byr.cn
 domain:byr.pt
 domain:bt.shu6.edu.cn
@@ -121,7 +200,8 @@ domain:tju.pt
 domain:tjupt.org
 domain:whupt.net
 domain:xauat.edu.cn
-# 6. 动漫 / 音乐 / 游戏垂直站
+
+# 7. 动漫 / 音乐 / 游戏垂直站
 domain:dicmusic.com
 domain:dmhy.best
 domain:dmhy.org
@@ -133,48 +213,50 @@ domain:kame.gay
 domain:leaves.red
 domain:rainbowisland.co
 domain:skyeysnow.com
-# 7. 独立 Tracker / PT 相关服务
+
+# 8. 独立 Tracker / PT 相关服务
 domain:cinefiles.info
-# 8. IYUU + 媒体 API
+
+# 9. IYUU + 媒体 API
 domain:iyuu.cn
 domain:iyuu.com
 domain:douban.com
 domain:doubaninfo.com
 domain:doubanio.com
-domain:emby.media
 domain:mikanani.me
-domain:mb6.top
-# 9. 阿里云 CDN / 网盘
+
+# 10. 阿里云 CDN / 网盘
 domain:aliyuncdn.com
 domain:aliyuncdn.net
 domain:aliyundrive.com
-# 10. Debian 国内镜像 / 高校镜像
+
+# 11. Debian 国内镜像 / 高校镜像
 domain:debian.org
 domain:debian.net
 domain:ustc.edu.cn
 domain:tsinghua.edu.cn
-# 11. GitHub 加速 / 仓库镜像
+
+# 12. GitHub 加速 / 仓库镜像
 domain:ghproxy.com
 domain:gh-proxy.com
 domain:gitclone.com
 domain:jsdelivr.net
 domain:npmmirror.com
 domain:github.akams.cn
-# 12. 证书服务
+
+# 13. 证书服务
 domain:digicert.com
 domain:entrust.net
 domain:symcd.com
 domain:omniroot.com
-# 13. NTP 时间服务
+
+# 14. NTP 时间服务
 domain:ntp.org
 domain:ntp.org.cn
 domain:pool.aliyun.com
 domain:ntp.aliyun.com
 domain:ntp.cloud.aliyuncs.com
 domain:ntp.tencent.com
-domain:ntp.sjtu.edu.cn
-domain:ntp.tuna.tsinghua.edu.cn
-domain:ntp.ustc.edu.cn
 domain:ntp.edu.cn
 domain:ntsc.ac.cn
 domain:time.apple.com
@@ -183,7 +265,8 @@ domain:time.windows.com
 domain:time.android.com
 domain:time.edu.cn
 domain:time.cloudflare.com
-# 14. 国内推送服务
+
+# 15. 国内推送服务
 domain:getui.com
 domain:getui.net
 domain:igexin.com
@@ -191,8 +274,136 @@ domain:gepush.com
 domain:mobileservice.cn
 domain:pushplus.plus
 domain:wxpusher.com
-# 15. 企业 / 办公推送 Webhook
+
+# 16. 企业 / 办公推送 Webhook
 domain:qyapi.weixin.qq.com
 domain:oapi.dingtalk.com
 domain:api.dingtalk.com
 domain:open.feishu.cn
+
+# 17. 运营商一键登录
+id6.me
+open.e.189.cn
+hmrz.wo.cn
+nishub1.10010.com
+enrichgw.10010.com
+*.cmpassport.com
+*.wosms.cn
+
+# 18. 金融/生活
+app.yinxiang.com
+domain:cmbchina.com
+domain:cmbimg.com
+*.pingan.com.cn
+*.10099.com.cn
+*.microdone.cn
+*.jegotrip.com.cn
+
+# 19. QQ/微信登录
+localhost.ptlogin2.qq.com
+localhost.sec.qq.com
+localhost.*.weixin.qq.com
+
+# 20. Apple 软件更新（国内 CDN）
+mesu.apple.com
+swscan.apple.com
+swdownload.apple.com
+swcdn.apple.com
+swdist.apple.com
+
+# 21. STUN 国内
+domain:stun.*
+domain:stun.*.*
+domain:stun.*.*.*
+domain:stun.*.*.*.*
+domain:stun.*.*.*.*.*
+domain:stun.*.*.*.*.*.*
+
+# 22. Steam 国内 CDN
+alibaba.cdn.steampipe.steamcontent.com
+
+# 23. PCDN
+# 厂商整域。节点都在子域上，用后缀。
+domain:bsccdn.net
+domain:ietheivaicai.com
+domain:kuiniuca.com
+domain:nexusedgeio.com
+domain:onethingpcs.com
+domain:pkoplink.com
+domain:saxysec.com
+domain:szbdyd.com
+domain:uhabo.com
+domain:xycdn.com
+# 具体主机。只后缀该主机，不带父域。
+domain:dyp2p-ali.douyucdn.cn
+domain:dyp2p-hw.douyucdn.cn
+domain:p2p-ali.douyucdn.cn
+domain:p2p.huya.com
+domain:p2p.qq.com
+domain:p2pchunk-hw.douyucdn.cn
+domain:p2pchunk-table.douyucdn.cn
+domain:p2pchunk-ws.douyucdn.cn
+domain:p2perrorlog.douyucdn.cn
+domain:p2plive-ali.douyucdn.cn
+domain:p2plive-ws.douyucdn.cn
+domain:p2plog.douyucdn.cn
+domain:p2ptun.qq.com
+domain:p2pupdate.gamedl.qq.com
+domain:p2pupgrade.gamedl.qq.com
+domain:p2pvod-ws.douyucdn.cn
+domain:pcdn.yximgs.com
+domain:stun.douyucdn.cn
+domain:stun.hitv.com
+domain:stun1.douyucdn.cn
+
+# 22. IoT 物联网设备云
+domain:miwifi.com
+domain:io.mi.com
+domain:miot-spec.org
+domain:miwifi.com
+domain:i.mi.com
+domain:xiaomixiaoai.com
+domain:xiaoaiassist.com
+domain:xiaoaiscan.net
+domain:xiaoaisound.com
+domain:myhuaweicloud.com
+domain:hicloud.com
+domain:tuya.com
+domain:tuya-inc.com
+domain:tuyaopen.com
+domain:aliyuncs.com
+domain:tencentdevices.com
+domain:iotvideo.qcloud.com
+domain:iotvideo.tencentcs.com
+domain:myqcloud.com
+domain:tencentcos.cn
+domain:tplinkcloud.com
+domain:tplinknbu.com
+domain:tplinkcloud.com.cn
+domain:ezviz.com
+domain:ezvizlife.com
+domain:ys7.com
+domain:hik-connect.com
+domain:hik-online.com
+domain:dvrdns.org
+domain:hikvision.com
+domain:heclouds.com
+domain:ctwing.cn
+domain:ctwing.com
+domain:10646.cn
+domain:cucciot.com
+domain:aqara.com
+domain:yeelight.com
+domain:orvibo.com
+domain:roborock.com
+domain:dreame.tech
+domain:viomi.com
+domain:imou.com
+domain:dahuatech.com
+domain:uniview.com
+domain:tiandy.com
+domain:360.cn
+domain:qihoo.com
+domain:zte.com.cn
+domain:netgear.com
+domain:asuscomm.com
