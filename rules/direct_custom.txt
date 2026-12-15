@@ -6,6 +6,7 @@
 +.biaozhuhero.com
 +.todesk.com
 +.oray.net
++.lxyun.xyz
 
 # 2. 加密 DNS / HTTPDNS
 +.aedns.weixin.qq.com
