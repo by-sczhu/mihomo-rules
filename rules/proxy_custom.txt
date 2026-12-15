@@ -8,9 +8,6 @@
 +.sspath.org
 +.anyway.best
 +.vunun.com
-+.lxy1015.top
-+.liangxin.xyz
-+.liangxin1.xyz
 
 # 2. 国外 DNS 服务
 +.dns.google
