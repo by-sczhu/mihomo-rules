@@ -13,10 +13,17 @@
 +.7777699.xyz
 +.777078.xyz
 
-#星网
+# 星网
 +.zlstar.sbs
 +.dyljstar.sbs
 +.zstarzzz.cc
+
+# NB
++.66jc.top
++.nimenshishangdi.cc
++.jueduibupao.top
++.niubifast.cc
++.woyaosongwaimai.top
 
 # 2. 加密 DNS / HTTPDNS
 +.aedns.weixin.qq.com
