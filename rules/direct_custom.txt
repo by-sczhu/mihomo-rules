@@ -6,7 +6,17 @@
 +.biaozhuhero.com
 +.todesk.com
 +.oray.net
+
+# 良心云
 +.lxyun.xyz
++.7770006.xyz
++.7777699.xyz
++.777078.xyz
+
+#星网
++.zlstar.sbs
++.dyljstar.sbs
++.zstarzzz.cc
 
 # 2. 加密 DNS / HTTPDNS
 +.aedns.weixin.qq.com
