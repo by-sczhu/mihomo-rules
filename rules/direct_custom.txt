@@ -16,7 +16,6 @@
 # 星网
 +.zlstar.sbs
 +.dyljstar.sbs
-+.zstarzzz.cc
 
 # NB
 +.66jc.top
