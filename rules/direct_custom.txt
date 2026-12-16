@@ -6,7 +6,6 @@
 +.biaozhuhero.com
 +.todesk.com
 +.oray.net
-+.xingchiapi.com
 
 # 良心云
 +.lxyun.xyz
