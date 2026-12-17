@@ -318,10 +318,6 @@ app.yinxiang.com
 +.jegotrip.com.cn
 
 # 19. QQ/微信登录
-+.ptlogin2.qq.com
-+.sec.qq.com
-+.qq.com
-+.weixin.qq.com
 
 # 20. Apple 软件更新（国内 CDN）
 mesu.apple.com
