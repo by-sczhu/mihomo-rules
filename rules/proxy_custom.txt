@@ -1,98 +1,45 @@
-# 1. 自定义代理 / 网络服务
+#  1. 自定义代理 / 网络服务 (2条) 
 +.kejiwanjia.net
 +.zstarzzz.cc
 
-# 2. 国外 DNS 服务
-+.dns.google
-+.dns.google.com
-+.cloudflare-dns.com
-+.one.one.one.one
+#  2. 国外 DNS 服务 (17条) 
 +.opendns.com
 +.quad9.net
 +.quad9dns.net
 +.adguard-dns.com
 +.adguard-dns.io
-+.dns.adguard.com
 +.nextdns.io
 +.cleanbrowsing.org
 +.dns.watch
-+.dns.sb
 +.controld.com
 +.rethinkdns.com
-+.mullvad.net
 +.opennicproject.org
 +.alternatedns.com
 +.safedns.com
 +.comodo.net
 +.dns.yandex.ru
++.dns.mullvad.net
++.libredns.gr
 
-# 以下为公司主域，范围较宽，不需要可整段删除
-+.verisign.com
-+.level3.com
-+.ntt.com
-+.yandex.com
 
-# 3. 路由器 / 固件 / 网络相关
-+.asuswrt-merlin.net
-+.asuswrt-merlin.ng
-+.asuswrt.net
-+.asus.com
-+.asus.com.cn
-+.openwrt.org
-+.dd-wrt.com
-+.tp-link.com
-+.tplink.com.cn
-+.netgear.com
-+.linksys.com
-+.ubnt.com
-+.ui.com
-+.mikrotik.com
-+.synology.com
-+.qnap.com
-+.googleapis.cn
-+.googleapis.com
-
-# 4. Docker 镜像 / 容器服务
+#  4. Docker 镜像 / 容器服务 (6条) 
 +.dockerproxy.com
 +.dockerproxy.net
-+.docker.io
-+.docker.com
 +.docker-cn.com
-+.daocloud.io
-+.quay.io
-+.gcr.io
 +.registry.k8s.io
 +.ghcr.io
 +.docker.elastic.co
-+.mirror.ccs.tencentyun.com
 
-# 5. 海外 PT / 私有站点
-+.avistaz.to
-+.beyond-hd.me
-+.bibliotik.me
-+.bitpt.cn
+#  5. 海外 PT / 私有站点 (4条) 
 +.blutopia.cc
-+.broadcasthe.net
-+.cinemaz.to
-+.exoticaz.to
-+.filelist.io
 +.ianon.app
-+.iptorrents.com
-+.itzmx.com
-+.jpopsuki.eu
 +.jptv.club
 +.morethantv.me
-+.myanonamouse.net
-+.nebulance.io
-+.passthepopcorn.me
-+.privatehd.to
-+.torrentleech.org
 
-# 6. 连通性探测 / 工具
+#  6. 连通性探测 / 工具 (21条) 
 +.cable.auth.com
 +.network-test.debian.org
 +.detectportal.firefox.com
-+.connectivitycheck.gstatic.com
 +.connectivitycheck.googlezip.net
 +.clients2.google.com
 +.clients3.google.com
@@ -104,9 +51,7 @@
 +.ipinfo.io
 +.ifconfig.me
 +.icanhazip.com
-+.api.ipify.org
 +.speedtest.net
-+.fast.com
 +.global.turn.twilio.com
 +.global.stun.twilio.com
 +.injections.adguard.org
@@ -114,10 +59,5 @@
 +.proxy.golang.org
 +.shark007.net
 
-# 7. STUN
-+.turn.*.*
-+.turn.*.*.*
-+.stun1.l.google.com
-+.stun2.l.google.com
-+.stun3.l.google.com
-+.stun4.l.google.com
+#  7. STUN (1条) 
++.turn.*
