@@ -1,115 +1,39 @@
-# 1. 自建及个性化服务
+#  1. 自建及个性化服务 (4条) 
 +.asusgo.com
-+.openos.org
 +.skk.moe
 +.zerx.dev
 +.biaozhuhero.com
-+.todesk.com
-+.oray.net
 
-# 良心云
+#  良心云 (4条) 
 +.lxyun.xyz
 +.7770006.xyz
 +.7777699.xyz
 +.777078.xyz
 
-# 星网
+#  星网 (2条) 
 +.zlstar.sbs
 +.dyljstar.sbs
 
-# NB
+#  NB (5条) 
 +.66jc.top
 +.nimenshishangdi.cc
 +.jueduibupao.top
 +.niubifast.cc
 +.woyaosongwaimai.top
 
-# 2. 加密 DNS / HTTPDNS
-+.aedns.weixin.qq.com
-+.apidns.kwd.inkuai.com
-+.dns.alidns.com
-+.dns.iqiyi.com
-+.dns.jd.com
-+.dns.jd.com.gslb.qianxun.com
-+.dns.qiyipic.iqiyi.com
-+.dns.qq.com
-+.dns.weibo.cn
-+.dns.weixin.qq.com
-+.doh.iqiyi.com
-+.doh.jd.com
-+.doh.ptqy.gitv.tv
-+.dotserver.douyucdn.cn
-+.hdns.ksyun.com
-+.httpdns-api.aliyuncs.com
-+.httpdns-browser.platform.dbankcloud.cn
-+.httpdns-platform-dbankcloud-com-drcn.wec.dbankedge.cn
-+.httpdns-sc.aliyuncs.com
-+.httpdns-sdk.n.netease.com
-+.httpdns.alicdn.com
-+.httpdns.aliyuncs.com
-+.httpdns.baidu.com
-+.httpdns.baidubce.com
-+.httpdns.bcelive.com
-+.httpdns.bilivideo.com
-+.httpdns.browser.miui.com
-+.httpdns.c.163.com
-+.httpdns.c.cdnhwc2.com
-+.httpdns.calorietech.com
-+.httpdns.cctv.com
-+.httpdns.danuoyi.tbcache.com
-+.httpdns.gslb.yy.com
-+.httpdns.huaweicloud.com
-+.httpdns.immomo.com
-+.httpdns.kg.qq.com
-+.httpdns.kwd.inkuai.com
-+.httpdns.meituan.com
-+.httpdns.music.163.com
-+.httpdns.music.ntes53.netease.com
-+.httpdns.n.netease.com
-+.httpdns.n.shifen.com
-+.httpdns.ocloud.heytapmobi.com
-+.httpdns.ocloud.oppomobile.com
-+.httpdns.platform.dbankcloud.cn
-
-# 华为 .com 解析，可能在境外
-+.httpdns.platform.dbankcloud.com
+#  华为 .com 解析，可能在境外 (1条) 
 +.httpdns.pro
-+.httpdns.push.heytapmobi.com
-+.httpdns.push.oppomobile.com
-+.httpdns.tantanapp.com
-+.httpdns.volcengineapi.com
-+.httpdns.yunxindns.com
-+.httpdns.yunxinfw.com
-+.httpdns.zhihu.com
-+.httpdns.zybang.com
-+.httpdns1.cc.cdnhwc5.com
-+.httpdnsmultiapi.meituan.com
-+.httpdnsmultiapivip.meituan.com
-+.httpdnsvip.meituan.com
-+.httpsdns.baidu.com
-+.ocloud-httpdns-cn.heytapmobi.com
-+.resolver.gslb.mi-idc.com
-+.resolver.mi.xiaomi.com
 
-# 全球节点，会被国内 DNS 解析并直连
-+.resolver.msg.global.xiaomi.net
-+.resolver.msg.xiaomi.net
-+.union-httpdns.gslb.yy.com
-+.yuyin-httpdns.gslb.yy.com
-
-# 3. 国内业务 API / 应用服务
+#  3. 国内业务 API / 应用服务 (4条) 
 +.xingchiapi.com
 +.ankaoxing.com
 +.scaqjg.com
 +.snssdk.com
 
-# 4. Nvidia 服务
-+.geforce.cn
-+.gputechconf.cn
-+.nvidia.cn
-cn.download.nvidia.com
+#  4. Nvidia 服务 (1条) 
++.nvidia.com
 
-# 5. 国内 PT 综合 / 影视站
+#  5. 国内 PT 综合 / 影视站 (71条) 
 +.0ff.cc
 +.1ptba.com
 +.52pt.site
@@ -130,15 +54,10 @@ cn.download.nvidia.com
 +.haidan.video
 +.hd4fans.org
 +.hdarea.cc
-+.hdarea.club
 +.hdatmos.club
-+.hdchina.org
-+.hdcmct.org
-+.hddolby.com
 +.uhddolby.com
 +.hdfans.org
 +.hdfun.me
-+.hdhome.org
 +.hdkyl.in
 +.hdkylin.top
 +.hdmayi.com
@@ -153,25 +72,17 @@ cn.download.nvidia.com
 +.hhan.club
 +.hhanclub.net
 +.hhanclub.top
-+.icetorrent.org
 +.ilovelemonhd.me
 +.kamept.com
-+.keepfrds.com
-+.kufei.com
 +.kufei.org
 +.leniter.org
 +.lemonhd.club
 +.lemonhd.net
 +.lemonhd.org
-+.m-team.cc
 +.m-team.io
-+.mt.cc
-+.nanyangpt.com
 +.nicept.net
 +.okpt.net
-+.open.cd
 +.oshen.win
-+.ourbits.club
 +.ourhelp.club
 +.pandapt.net
 +.piggo.me
@@ -181,7 +92,6 @@ cn.download.nvidia.com
 +.ptfans.cc
 +.pthome.net
 +.pthome.org
-+.pterclub.com
 +.pterclub.net
 +.ptsbao.club
 +.pttime.fun
@@ -191,35 +101,20 @@ cn.download.nvidia.com
 +.sharkpt.net
 +.skyey2.com
 +.soulvoice.club
-+.springsunday.net
-+.totheglory.im
-+.ubits.club
 +.ultrahd.net
 +.wintersakura.net
-+.xingtan.one
 +.zhuque.in
 +.zmpt.cc
 
-# 6. 高校 PT 站点
-+.byr.cn
+#  6. 高校 PT 站点 (6条) 
 +.byr.pt
-+.bt.shu6.edu.cn
-+.cgbt.cn
 +.52v6.com
 +.hitpt.com
-+.hudbt.hust.edu.cn
-+.neu6.edu.cn
-+.nexushd.org
 +.npupt.com
-+.nwsuaf6.edu.cn
-+.pt.scau.edu.cn
-+.sjtu.edu.cn
 +.tju.pt
-+.tjupt.org
 +.whupt.net
-+.xauat.edu.cn
 
-# 7. 动漫 / 音乐 / 游戏垂直站
+#  7. 动漫 / 音乐 / 游戏垂直站 (11条) 
 +.dicmusic.com
 +.dmhy.best
 +.dmhy.org
@@ -232,143 +127,64 @@ cn.download.nvidia.com
 +.rainbowisland.co
 +.skyeysnow.com
 
-# 8. 独立 Tracker / PT 相关服务
+#  8. 独立 Tracker / PT 相关服务 (1条) 
 +.cinefiles.info
 
-# 9. IYUU + 媒体 API
-+.iyuu.cn
+#  9. IYUU + 媒体 API (2条) 
 +.iyuu.com
-+.douban.com
-+.doubaninfo.com
-+.doubanio.com
 +.mikanani.me
 
-# 10. 阿里云 CDN / 网盘
-+.aliyuncdn.com
-+.aliyuncdn.net
-+.aliyundrive.com
-
-# 11. Debian 国内镜像 / 高校镜像
+#  11. Debian 国内镜像 / 高校镜像 (2条) 
 +.debian.org
 +.debian.net
-+.ustc.edu.cn
-+.tsinghua.edu.cn
 
-# 12. GitHub 加速 / 仓库镜像
+#  12. GitHub 加速 / 仓库镜像 (3条) 
 +.ghproxy.com
 +.gh-proxy.com
-+.gitclone.com
 +.jsdelivr.net
-+.npmmirror.com
-+.github.akams.cn
 
-# 13. 证书服务
+#  13. 证书服务 (4条) 
 +.digicert.com
 +.entrust.net
 +.symcd.com
 +.omniroot.com
 
-# 14. NTP 时间服务
+#  14. NTP 时间服务 (6条) 
 +.ntp.org
-+.ntp.org.cn
-+.pool.aliyun.com
-+.ntp.aliyun.com
-+.ntp.cloud.aliyuncs.com
-+.ntp.tencent.com
-+.ntp.edu.cn
-+.ntsc.ac.cn
 +.time.apple.com
 +.time.asia.apple.com
 +.time.windows.com
 +.time.android.com
-+.time.edu.cn
 +.time.cloudflare.com
 
-# 15. 国内推送服务
+#  15. 国内推送服务 (5条) 
 +.getui.com
 +.getui.net
 +.igexin.com
 +.gepush.com
-+.mobileservice.cn
-+.pushplus.plus
 +.wxpusher.com
 
-# 16. 企业 / 办公推送 Webhook
-+.qyapi.weixin.qq.com
-+.oapi.dingtalk.com
-+.api.dingtalk.com
-+.open.feishu.cn
-
-# 17. 运营商一键登录
+#  17. 运营商一键登录 (2条) 
 +.id6.me
-+.open.e.189.cn
-+.hmrz.wo.cn
-+.nishub1.10010.com
-+.enrichgw.10010.com
 +.cmpassport.com
-+.wosms.cn
 
-# 18. 金融/生活
-app.yinxiang.com
-+.cmbchina.com
-+.cmbimg.com
-+.pingan.com.cn
-+.10099.com.cn
-+.microdone.cn
-+.jegotrip.com.cn
-
-# 19. QQ/微信登录
-
-# 20. Apple 软件更新（国内 CDN）
+#  20. Apple 软件更新（国内 CDN） (5条) 
 mesu.apple.com
 swscan.apple.com
 swdownload.apple.com
 swcdn.apple.com
 swdist.apple.com
 
-# 21. STUN 国内
+#  21. STUN 国内 (1条) 
 +.stun.*
-+.stun.*.*
-+.stun.*.*.*
-+.stun.*.*.*.*
-+.stun.*.*.*.*.*
-+.stun.*.*.*.*.*.*
 
-# 22. Steam 国内 CDN
-alibaba.cdn.steampipe.steamcontent.com
+#  22. Steam 国内 CDN (1条) 
++.steamcontent.com
 
-# 23. PCDN 节点
-
-# 厂商节点都在子域上，用后缀。
-+.bsccdn.net
+#  厂商节点都在子域上，用后缀。 (6条) 
 +.ietheivaicai.com
-+.kuiniuca.com
 +.nexusedgeio.com
-+.onethingpcs.com
-+.pkoplink.com
 +.saxysec.com
 +.szbdyd.com
 +.uhabo.com
 +.xycdn.com
-
-# 具体主机。只后缀该主机，不带父域。
-+.dyp2p-ali.douyucdn.cn
-+.dyp2p-hw.douyucdn.cn
-+.p2p-ali.douyucdn.cn
-+.p2p.huya.com
-+.p2p.qq.com
-+.p2pchunk-hw.douyucdn.cn
-+.p2pchunk-table.douyucdn.cn
-+.p2pchunk-ws.douyucdn.cn
-+.p2perrorlog.douyucdn.cn
-+.p2plive-ali.douyucdn.cn
-+.p2plive-ws.douyucdn.cn
-+.p2plog.douyucdn.cn
-+.p2ptun.qq.com
-+.p2pupdate.gamedl.qq.com
-+.p2pupgrade.gamedl.qq.com
-+.p2pvod-ws.douyucdn.cn
-+.pcdn.yximgs.com
-+.stun.douyucdn.cn
-+.stun.hitv.com
-+.stun1.douyucdn.cn
