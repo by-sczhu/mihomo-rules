@@ -191,8 +191,6 @@ time1.cloud.tencent.com
 #  17. 运营商一键登录 (2条) 
 +.id6.me
 +.cmpassport.com
-+.iot.mi.com
-api.io.mi.com
 
 #  20. Apple 软件更新（国内 CDN） (5条) 
 mesu.apple.com
@@ -225,6 +223,42 @@ stun.*.*.*
 
 # Hearthstone CN / Blizzard / NetEase
 +.blizzard.cn
+
+# IoT / 智能家居 域名集
+# 1. 小米 / 米家 (Mijia)
+api.io.mi.com
+device.io.mi.com
++.market.xiaomi.com
+
+# 2. 涂鸦智能 (Tuya / Smart Life)
++.tuyacn.com
++.tuyaus.com
++.tuyaeu.com
++.tuyain.com
++.iotbing.com
+
+# 3. 绿米 (Aqara)
++.aqara.cn
++.aqara.com
++.ankasa.cn
+
+# 4. 路由器 / 网关 / AP
++.router.asus.com
++.asusrouter.com
++.tplinkwifi.net
++.tplinkrepeater.net
++.tplinkmodem.net
++.tplinkap.net
++.linksyssmartwifi.com
++.linksys.com
++.mynetgear.com
++.routerlogin.net
++.routerlogin.com
+heartbeat.belkin.com
++.belkin.com
+
+# 5. 本地 DNS / AdGuard
+local.adguard.org
 +.blizzard.com
 +.blzstatic.cn
 +.gameyw.netease.com
