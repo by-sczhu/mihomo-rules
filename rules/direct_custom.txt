@@ -1,39 +1,39 @@
-#  1. 自建及个性化服务 (4条) 
+# 1. 自建及个性化服务 (4条)
 +.asusgo.com
 +.skk.moe
 +.zerx.dev
 +.biaozhuhero.com
 
-#  良心云 (4条) 
+# 2. 良心云 (4条)
 +.lxyun.xyz
 +.7770006.xyz
 +.7777699.xyz
 +.777078.xyz
 
-#  星网 (2条) 
+# 3. 星网 (2条)
 +.zlstar.sbs
 +.dyljstar.sbs
 
-#  NB (5条) 
+# 4. NB (5条)
 +.66jc.top
 +.nimenshishangdi.cc
 +.jueduibupao.top
 +.niubifast.cc
 +.woyaosongwaimai.top
 
-#  华为 .com 解析，可能在境外 (1条) 
+# 5. 华为 httpdns 解析（可能在境外）(1条)
 +.httpdns.pro
 
-#  3. 国内业务 API / 应用服务 (4条) 
+# 6. 国内业务 API / 应用服务 (4条)
 +.xingchiapi.com
 +.ankaoxing.com
 +.scaqjg.com
 +.snssdk.com
 
-#  4. Nvidia 服务 (1条) 
+# 7. Nvidia 服务 (1条)
 +.nvidia.com
 
-#  5. 国内 PT 综合 / 影视站 (71条) 
+# 8. 国内 PT 综合 / 影视站 (71条)
 +.0ff.cc
 +.1ptba.com
 +.52pt.site
@@ -106,7 +106,7 @@
 +.zhuque.in
 +.zmpt.cc
 
-#  6. 高校 PT 站点 (6条) 
+# 9. 高校 PT 站点 (6条)
 +.byr.pt
 +.52v6.com
 +.hitpt.com
@@ -114,7 +114,7 @@
 +.tju.pt
 +.whupt.net
 
-#  7. 动漫 / 音乐 / 游戏垂直站 (11条) 
+# 10. 动漫 / 音乐 / 游戏垂直站 (11条)
 +.dicmusic.com
 +.dmhy.best
 +.dmhy.org
@@ -127,29 +127,29 @@
 +.rainbowisland.co
 +.skyeysnow.com
 
-#  8. 独立 Tracker / PT 相关服务 (1条) 
+# 11. 独立 Tracker / PT 相关服务 (1条)
 +.cinefiles.info
 
-#  9. IYUU + 媒体 API (2条) 
+# 12. IYUU + 媒体 API (2条)
 +.iyuu.com
 +.mikanani.me
 
-#  11. Debian 国内镜像 / 高校镜像 (2条) 
+# 13. Debian 国内镜像 / 高校镜像 (2条)
 +.debian.org
 +.debian.net
 
-#  12. GitHub 加速 / 仓库镜像 (3条) 
+# 14. GitHub 加速 / 仓库镜像 (3条)
 +.ghproxy.com
 +.gh-proxy.com
 +.jsdelivr.net
 
-#  13. 证书服务 (4条) 
+# 15. 证书服务 (4条)
 +.digicert.com
 +.entrust.net
 +.symcd.com
 +.omniroot.com
 
-#  14. NTP 时间服务 (6条) 
+# 16. NTP 时间服务 (30条)
 +.ntp.org
 +.time.edu.cn
 +.ntp.org.cn
@@ -181,18 +181,18 @@ ntp6.*.com
 ntp7.*.com
 time1.cloud.tencent.com
 
-#  15. 国内推送服务 (5条) 
+# 17. 国内推送服务 (5条)
 +.getui.com
 +.getui.net
 +.igexin.com
 +.gepush.com
 +.wxpusher.com
 
-#  17. 运营商一键登录 (2条) 
+# 18. 运营商一键登录 (2条)
 +.id6.me
 +.cmpassport.com
 
-#  20. Apple 软件更新（国内 CDN） (5条) 
+# 19. Apple 软件更新（国内 CDN）(6条)
 mesu.apple.com
 swscan.apple.com
 swquery.apple.com
@@ -200,7 +200,7 @@ swdownload.apple.com
 swcdn.apple.com
 swdist.apple.com
 
-#  21. STUN 国内 (1条) 
+# 20. STUN (6条)
 stun.*.*
 stun.*.*.*
 +.stun.*.*
@@ -208,41 +208,43 @@ stun.*.*.*
 +.stun.*.*.*.*
 +.stun.*.*.*.*.*
 
-#  22. Steam 国内 CDN (1条) 
+# 21. Steam 国内 CDN (1条)
 +.steamcontent.com
 
-#  厂商节点都在子域上，用后缀。 (6条) 
+# 22. 厂商 CDN 节点（子域后缀）(6条)
 +.ietheivaicai.com
 +.nexusedgeio.com
 +.saxysec.com
 +.szbdyd.com
 +.uhabo.com
 +.xycdn.com
+
+# 23. 微软连通性检测 (2条)
 +.msftconnecttest.com
 +.msftncsi.com
 
-# Hearthstone CN / Blizzard / NetEase
+# 24. Hearthstone / Blizzard / NetEase (4条)
 +.blizzard.cn
++.blizzard.com
++.blzstatic.cn
++.gameyw.netease.com
 
-# IoT / 智能家居 域名集
-# 1. 小米 / 米家 (Mijia)
+# 25. IoT / 智能家居 (25条)
+# 小米 / 米家
 api.io.mi.com
 device.io.mi.com
 +.market.xiaomi.com
-
-# 2. 涂鸦智能 (Tuya / Smart Life)
+# 涂鸦智能 (Tuya / Smart Life)
 +.tuyacn.com
 +.tuyaus.com
 +.tuyaeu.com
 +.tuyain.com
 +.iotbing.com
-
-# 3. 绿米 (Aqara)
+# 绿米 (Aqara)
 +.aqara.cn
 +.aqara.com
 +.ankasa.cn
-
-# 4. 路由器 / 网关 / AP
+# 路由器 / 网关 / AP
 +.router.asus.com
 +.asusrouter.com
 +.tplinkwifi.net
@@ -256,9 +258,5 @@ device.io.mi.com
 +.routerlogin.com
 heartbeat.belkin.com
 +.belkin.com
-
-# 5. 本地 DNS / AdGuard
+# 本地 DNS / AdGuard
 local.adguard.org
-+.blizzard.com
-+.blzstatic.cn
-+.gameyw.netease.com
