@@ -4,6 +4,9 @@
 +.zerx.dev
 +.biaozhuhero.com
 
+# 本地 DNS / AdGuard
+local.adguard.org
+
 # 2. 良心云 (4条)
 +.lxyun.xyz
 +.7770006.xyz
@@ -256,7 +259,4 @@ device.io.mi.com
 +.mynetgear.com
 +.routerlogin.net
 +.routerlogin.com
-heartbeat.belkin.com
 +.belkin.com
-# 本地 DNS / AdGuard
-local.adguard.org
