@@ -191,6 +191,8 @@ time1.cloud.tencent.com
 #  17. 运营商一键登录 (2条) 
 +.id6.me
 +.cmpassport.com
++.iot.mi.com
+api.io.mi.com
 
 #  20. Apple 软件更新（国内 CDN） (5条) 
 mesu.apple.com
