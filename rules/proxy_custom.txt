@@ -1,6 +1,7 @@
 #  1. 自定义代理 / 网络服务 (2条) 
 +.kejiwanjia.net
 +.zstarzzz.cc
++.googleapis.cn
 
 #  2. 国外 DNS 服务 (17条) 
 +.opendns.com
