@@ -55,6 +55,7 @@ local.adguard.org
 +.hd4fans.org
 +.hdarea.cc
 +.hdatmos.club
++.hddolby.com
 +.uhddolby.com
 +.hdfans.org
 +.hdfun.me
