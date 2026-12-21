@@ -9,6 +9,7 @@ local.adguard.org
 
 # 2. 良心云 (4条)
 +.lxyun.xyz
++.7770006.xyz
 
 # 3. 星网 (2条)
 +.zlstar.sbs
@@ -208,6 +209,7 @@ stun.*.*.*
 +.stun.*.*.*
 +.stun.*.*.*.*
 +.stun.*.*.*.*.*
++.tailscale.com
 
 # 21. Steam 国内 CDN (1条)
 +.steamcontent.com
