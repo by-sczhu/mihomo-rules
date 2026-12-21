@@ -24,6 +24,7 @@ local.adguard.org
 +.jueduibupao.top
 +.niubifast.cc
 +.woyaosongwaimai.top
++.fyorewbewn.com
 
 # 5. 华为 httpdns 解析（可能在境外）(1条)
 +.httpdns.pro
