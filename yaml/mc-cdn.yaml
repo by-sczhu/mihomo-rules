@@ -277,7 +277,7 @@ rule-providers:
 
   # Media 域名规则集
   spotify:                   {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/spotify.mrs}
-  category-entertainment:   {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment.mrs}
+  category-entertainment:    {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-entertainment.mrs}
   category-porn:             {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-porn.mrs}
   category-media:            {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-media.mrs}
 
