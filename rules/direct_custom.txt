@@ -9,9 +9,6 @@ local.adguard.org
 
 # 2. 良心云 (4条)
 +.lxyun.xyz
-+.7770006.xyz
-+.7777699.xyz
-+.777078.xyz
 
 # 3. 星网 (2条)
 +.zlstar.sbs
