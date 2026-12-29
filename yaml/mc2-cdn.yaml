@@ -122,36 +122,32 @@ proxy-groups:
   - {name: Speedtest,    <<: *SelectPY, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Speedtest.png}
 
   # ==================== 地区策略组 ====================
-  # 地区入口：自动 / 均衡-散列 / 均衡-轮询；不跨地区混合节点
+  # 节点选择策略组：自动 / 均衡-散列 / 均衡-轮询
   - {name: 香港策略,      type: select, proxies: [香港自动, 香港均衡-散列, 香港均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
   - {name: 台湾策略,      type: select, proxies: [台湾自动, 台湾均衡-散列, 台湾均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
   - {name: 新加坡策略,    type: select, proxies: [新加坡自动, 新加坡均衡-散列, 新加坡均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
   - {name: 日本策略,      type: select, proxies: [日本自动, 日本均衡-散列, 日本均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
   - {name: 美国策略,      type: select, proxies: [美国自动, 美国均衡-散列, 美国均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
-  # 香港节点池：三种模式使用同一地区筛选条件
+  # 自动测速节点池
   - {name: 香港自动,           <<: *BaseUT, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-  - {name: 香港均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-  - {name: 香港均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-
-  # 台湾节点池
   - {name: 台湾自动,           <<: *BaseUT, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-  - {name: 台湾均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-  - {name: 台湾均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-
-  # 新加坡节点池
   - {name: 新加坡自动,         <<: *BaseUT, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-  - {name: 新加坡均衡-散列,    <<: *BaseLBCH, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-  - {name: 新加坡均衡-轮询,    <<: *BaseLBRR, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-
-  # 日本节点池
   - {name: 日本自动,           <<: *BaseUT, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-  - {name: 日本均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-  - {name: 日本均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-
-  # 美国节点池
   - {name: 美国自动,           <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
+
+  # 负载均衡-散列节点池  
+  - {name: 香港均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
+  - {name: 台湾均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
+  - {name: 新加坡均衡-散列,    <<: *BaseLBCH, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
+  - {name: 日本均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
   - {name: 美国均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
+  
+  # 负载均衡-轮询节点池   
+  - {name: 香港均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
+  - {name: 台湾均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
+  - {name: 新加坡均衡-轮询,    <<: *BaseLBRR, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
+  - {name: 日本均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
   - {name: 美国均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
 
   # ==================== 其他策略组 ====================
