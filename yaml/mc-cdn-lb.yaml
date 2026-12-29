@@ -1,11 +1,12 @@
-# =================================================
+# ====================================================
 #
 #            Magic Catling2 优化配置
-#                               -- Mihomo v1.19.20+
-#                                   --by:2026-12-06
-# =================================================
+#
+#                                  -- Mihomo v1.19.20+
+#                                      --by:2026-12-29
+# ====================================================
 
-  # ==================== 锚 点 开 始 ====================
+# ==================== 锚 点 开 始 ====================
 rule-anchor:
   # 节点订阅-锚点基础配置
   BasePD: &BasePD {type: http, interval: 86400, proxy: DIRECT, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 300, timeout: 5000, lazy: true, expected-status: 204}, exclude-filter: *FilterEX}
@@ -37,9 +38,9 @@ rule-anchor:
   DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
   IPcidrMrs: &IPcidrMrs {type: http, interval: 86400, behavior: ipcidr, format: mrs}
 
-  # ==================== 锚 点 结 束 ====================
+# ==================== 锚 点 结 束 ====================
 
-  # ==================== 节 点 订 阅 ====================
+# ==================== 节 点 订 阅 ====================
 proxy-providers:
   # 主要订阅源 - 主节点集合，使用时请修改
   MC: {<<: *BasePD, url: 'http://10.0.0.9:3001/h9bLFTTreH7DGqla6MV9/download/collection/MC', override: {additional-prefix: '[MC] '}}
@@ -47,7 +48,7 @@ proxy-providers:
   # 备用订阅源 - 备选优节点集合，使用时请修改
   BK: {<<: *BasePD, url: 'http://10.0.0.9:3001/h9bLFTTreH7DGqla6MV9/download/collection/BK', override: {additional-prefix: '[BK] '}}
 
- # ==================== 节 点 代 理 ====================
+# ==================== 节 点 代 理 ====================
 proxies: []
 
 proxy-groups:
@@ -56,7 +57,7 @@ proxy-groups:
   - {name: 默认代理,      <<: *SelectFB, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Proxy.png}
 
   # 故转分组策略
-  - {name: 故障转移,      <<: *BaseFB, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Auto.png}
+  - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Auto.png}
 
   # AI 分组策略
   - {name: 智能手动,      type: select, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/proxy.png}
@@ -158,7 +159,7 @@ proxy-groups:
   - {name: 其它自选,  type: select, include-all: true, exclude-filter: *FilterOT, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Rainbow_1.png}
   - {name: 全球手动,  type: select, include-all: true, exclude-filter: *FilterAL, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Global.png}
 
- # ==================== 节 点 路 由 ====================
+# ==================== 节 点 路 由 ====================
 rules:
   # 设备直连：内网 / 特殊设备规则
   - SRC-IP-CIDR,10.0.0.2/32,DIRECT
@@ -257,7 +258,7 @@ rules:
   # 最终兜底策略
   - MATCH,漏网之鱼
 
- # ==================== 规 则 集 ====================
+# ==================== 规 则 集 ====================
 rule-providers:
   # 内网规则集
   private:                   {<<: *DomainMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/private.mrs}
@@ -349,4 +350,4 @@ rule-providers:
   google_ip:                 {<<: *IPcidrMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/google.mrs}
   telegram_ip:               {<<: *IPcidrMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/telegram.mrs}
   twitter_ip:                {<<: *IPcidrMrs, url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geoip/twitter.mrs}
- # ==================== --EOF-- ====================
+# ==================== --EOF-- ====================
