@@ -130,25 +130,25 @@ proxy-groups:
   - {name: 美国策略,      type: select, proxies: [美国自动, 美国均衡-散列, 美国均衡-轮询], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
   # 自动测速节点池
-  - {name: 香港自动,           <<: *BaseUT, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-  - {name: 台湾自动,           <<: *BaseUT, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-  - {name: 新加坡自动,         <<: *BaseUT, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-  - {name: 日本自动,           <<: *BaseUT, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-  - {name: 美国自动,           <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
+  - {name: 香港自动,           <<: *BaseUT, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
+  - {name: 台湾自动,           <<: *BaseUT, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
+  - {name: 新加坡自动,         <<: *BaseUT, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
+  - {name: 日本自动,           <<: *BaseUT, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
+  - {name: 美国自动,           <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
   # 负载均衡-散列节点池  
-  - {name: 香港均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-  - {name: 台湾均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-  - {name: 新加坡均衡-散列,    <<: *BaseLBCH, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-  - {name: 日本均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-  - {name: 美国均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
+  - {name: 香港均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
+  - {name: 台湾均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
+  - {name: 新加坡均衡-散列,    <<: *BaseLBCH, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
+  - {name: 日本均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
+  - {name: 美国均衡-散列,      <<: *BaseLBCH, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
   
   # 负载均衡-轮询节点池   
-  - {name: 香港均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX}
-  - {name: 台湾均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX}
-  - {name: 新加坡均衡-轮询,    <<: *BaseLBRR, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX}
-  - {name: 日本均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX}
-  - {name: 美国均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX}
+  - {name: 香港均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
+  - {name: 台湾均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
+  - {name: 新加坡均衡-轮询,    <<: *BaseLBRR, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
+  - {name: 日本均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
+  - {name: 美国均衡-轮询,      <<: *BaseLBRR, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
   # ==================== 其他策略组 ====================
   - {name: 其它自选,  type: select, include-all: true, exclude-filter: *FilterOT, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Rainbow_1.png}
