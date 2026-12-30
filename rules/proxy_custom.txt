@@ -42,9 +42,6 @@
 +.network-test.debian.org
 +.detectportal.firefox.com
 +.connectivitycheck.googlezip.net
-+.clients2.google.com
-+.clients3.google.com
-+.clients4.google.com
 +.captive.apple.com
 +.www.msftconnecttest.com
 +.dns.msftncsi.com
