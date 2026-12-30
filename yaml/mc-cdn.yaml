@@ -145,7 +145,6 @@ rules:
   # 国内专用规则
   - RULE-SET,apple-cn,国内直连
   - RULE-SET,cloudflare-cn,国内直连
-  - RULE-SET,google-cn,国内直连
   - RULE-SET,microsoft-cn,国内直连
   - RULE-SET,steam-cn,国内直连
 
@@ -169,6 +168,7 @@ rules:
 
   # Google / YouTube 服务规则
   - RULE-SET,youtube,YouTube
+  - RULE-SET,google-cn,Google
   - RULE-SET,google,Google
 
   # Microsoft 服务规则
