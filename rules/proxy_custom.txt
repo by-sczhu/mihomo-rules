@@ -2,6 +2,11 @@
 +.kejiwanjia.net
 +.zstarzzz.cc
 +.gvt1.com
++.google.com
++.googleusercontent.com
++.gvt1.com
++.gvt1-cn.com
++.gvt2-cn.com
 
 #  2. 国外 DNS 服务 (17条) 
 +.opendns.com
