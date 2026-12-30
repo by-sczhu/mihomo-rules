@@ -160,16 +160,12 @@ local.adguard.org
 +.time.edu.cn
 +.ntp.org.cn
 +.pool.ntp.org
-time.apple.com
-time.asia.apple.com
 time.windows.com
 time.android.com
 time.cloudflare.com
 time.*.com
 time.*.gov
 time.*.edu.cn
-time.*.apple.com
-time-ios.apple.com
 time1.*.com
 time2.*.com
 time3.*.com
