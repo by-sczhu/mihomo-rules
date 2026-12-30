@@ -134,7 +134,7 @@ rules:
   - RULE-SET,category-ads-all,REJECT
 
   # 保留原有 QUIC 拦截范围：非 CN 的 UDP/443；CN 重叠域名继续豁免
-  - AND,((NETWORK,UDP),(DST-PORT,443),(RULE-SET,geolocation-!cn),(NOT,((RULE-SET,cn)))),REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,443),(NOT,((RULE-SET,cn)))),REJECT
 
   # 自定义直连规则
   - RULE-SET,direct_custom,DIRECT
