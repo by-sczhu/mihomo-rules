@@ -151,7 +151,7 @@ proxy-groups:
 
   # ==================== 其他策略组 ====================
   - {name: 其它自选,          type: select, include-all: true, filter: *FilterOT, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Rainbow_1.png}
-  - {name: 全球手动,          type: select, include-all: true, filter: *FilterAL, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Global.png}
+  - {name: 全球手动,          type: select, include-all: true, exclude-filter: *FilterAL, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Global.png}
 
 # ==================== 节 点 路 由 ====================
 rules:
