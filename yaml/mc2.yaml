@@ -37,7 +37,7 @@ rule-anchor:
   BaseFB: &BaseFB {type: fallback, interval: 300, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 2, empty-fallback: REJECT, hidden: false}
  
   # 负载均衡基础配置
-  BaseLB: &BaseLB {type: load-balance, strategy: consistent-hashing, interval: 600, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 3, empty-fallback: REJECT, hidden: false, include-all: true}
+  BaseLB: &BaseLB {type: load-balance, strategy: consistent-hashing, interval: 600, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 3, empty-fallback: REJECT, hidden: true, include-all: true}
   
   # 规则集-锚点基础配置
   DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
