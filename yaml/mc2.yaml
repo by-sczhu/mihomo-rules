@@ -14,10 +14,10 @@ rule-anchor:
   
   # 节点选择-锚点基础配置
   SelectDC: &SelectDC {type: select, proxies: [DIRECT, 默认代理]}
-  SelectFN: &SelectFN {type: select, proxies: [默认代理, 手动选择, 自动选择, 故障转移, 其它自选, 全球手动, DIRECT]}
+  SelectFN: &SelectFN {type: select, proxies: [默认代理, 手动选择, 自动选择, 故障转移, 负载均衡, 其它自选, 全球手动, DIRECT]}
   SelectAI: &SelectAI {type: select, proxies: [智能手动, 故障转移, 默认代理, 手动选择, 自动选择, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
-  SelectFB: &SelectFB {type: select, proxies: [故障转移, 手动选择, 自动选择, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
-  SelectPY: &SelectPY {type: select, proxies: [默认代理, 手动选择, 自动选择, 故障转移, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
+  SelectFB: &SelectFB {type: select, proxies: [故障转移, 手动选择, 自动选择, 负载均衡, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
+  SelectPY: &SelectPY {type: select, proxies: [默认代理, 手动选择, 自动选择, 故障转移, 负载均衡, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
 
   # 节点筛选-锚点基础配置
   FilterHK: &FilterHK '(?i)(香港|港服|🇭🇰|(^|[^A-Za-z0-9])Hong[ _-]?Kong([^A-Za-z]|$)|(^|[^A-Za-z0-9])HK[0-9]*([^A-Za-z]|$)|(^|[^A-Za-z0-9])HKG[0-9]*([^A-Za-z]|$))'
@@ -66,7 +66,7 @@ proxy-groups:
 
   # 节点手动/自动选择策略
   - {name: 手动选择,      type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ULB.png}
-  - {name: 自动选择,      <<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
+  - {name: 自动选择,      <<: *BaseUT, proxies: [香港自动, 台湾自动, 新加坡自动, 日本自动, 美国自动], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
 
   # 区域分组策略
   - {name: 国内直连,      <<: *SelectDC, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/China.png}
@@ -74,7 +74,10 @@ proxy-groups:
 
   # 故转分组策略
   - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png}
-
+  
+  # 负载均衡
+  - {name: 负载均衡,      <<: *BaseFB, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png} 
+  
   # 漏网之鱼策略
   - {name: 漏网之鱼,      <<: *SelectFN, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Final.png}
 
@@ -131,11 +134,11 @@ proxy-groups:
 
   # ==================== 地区策略组 ====================
   # 节点选择策略组：自动 / 负载均衡
-  - {name: 香港策略,          type: select, proxies: [香港自动, 香港-负载均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
-  - {name: 台湾策略,          type: select, proxies: [台湾自动, 台湾-负载均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
-  - {name: 新加坡策略,        type: select, proxies: [新加坡自动, 新加坡-负载均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
-  - {name: 日本策略,          type: select, proxies: [日本自动, 日本-负载均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
-  - {name: 美国策略,          type: select, proxies: [美国自动, 美国-负载均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
+  - {name: 香港策略,          type: select, proxies: [香港自动, 香港均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
+  - {name: 台湾策略,          type: select, proxies: [台湾自动, 台湾均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
+  - {name: 新加坡策略,        type: select, proxies: [新加坡自动, 新加坡均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
+  - {name: 日本策略,          type: select, proxies: [日本自动, 日本均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
+  - {name: 美国策略,          type: select, proxies: [美国自动, 美国均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
   # 自动测速节点池
   - {name: 香港自动,          <<: *BaseUT, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
@@ -145,11 +148,11 @@ proxy-groups:
   - {name: 美国自动,          <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
 
   # 负载均衡-散列节点池  
-  - {name: 香港-负载均衡,      <<: *BaseLB, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 台湾-负载均衡,      <<: *BaseLB, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 新加坡-负载均衡,    <<: *BaseLB, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 日本-负载均衡,      <<: *BaseLB, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 美国-负载均衡,      <<: *BaseLB, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 香港均衡,      <<: *BaseLB, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 台湾均衡,      <<: *BaseLB, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 新加坡均衡,    <<: *BaseLB, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 日本均衡,      <<: *BaseLB, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 美国均衡,      <<: *BaseLB, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
 
   # ==================== 其他策略组 ====================
   - {name: 其它自选,          type: select, include-all: true, exclude-filter: *FilterOT, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Rainbow_1.png}
