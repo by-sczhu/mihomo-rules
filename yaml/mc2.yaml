@@ -93,9 +93,6 @@ proxy-groups:
   # AI 服务策略
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
-
-  # Meta 服务策略
-  - {name: Meta,         <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
   - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
 
   # Google 服务策略
@@ -113,7 +110,10 @@ proxy-groups:
 
   # Microsoft 服务策略
   - {name: Microsoft,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Microsoft.png}
-
+  
+  # Meta 服务策略
+  - {name: Meta,         <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
+  
    # X 服务策略
   - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
 
