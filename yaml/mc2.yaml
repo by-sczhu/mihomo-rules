@@ -18,7 +18,7 @@ rule-anchor:
   SelectLB: &SelectLB {type: select, proxies: [负载均衡, 默认代理, 智能手动, 手动选择, 自动选择, 故障转移, 其它自选, 全球手动, DIRECT]}  
   SelectAI: &SelectAI {type: select, proxies: [智能手动, 默认代理, 手动选择, 自动选择, 负载均衡, 故障转移, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
   SelectFB: &SelectFB {type: select, proxies: [故障转移, 智能手动, 手动选择, 自动选择, 负载均衡, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
-  SelectPY: &SelectPY {type: select, proxies: [默认代理, 手动选择, 自动选择, 负载均衡, 故障转移, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
+  SelectPY: &SelectPY {type: select, proxies: [默认代理, 智能手动, 手动选择, 自动选择, 负载均衡, 故障转移, 香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
 
   # 节点筛选-锚点基础配置
   FilterHK: &FilterHK '(?i)(香港|港服|🇭🇰|(^|[^A-Za-z0-9])Hong[ _-]?Kong([^A-Za-z]|$)|(^|[^A-Za-z0-9])HK[0-9]*([^A-Za-z]|$)|(^|[^A-Za-z0-9])HKG[0-9]*([^A-Za-z]|$))'
