@@ -153,11 +153,11 @@ proxy-groups:
   - {name: 美国自动,          <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
 
   # 负载均衡-散列节点池  
-  - {name: 香港均衡,      <<: *BaseLB, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 台湾均衡,      <<: *BaseLB, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 新加坡均衡,    <<: *BaseLB, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 日本均衡,      <<: *BaseLB, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 美国均衡,      <<: *BaseLB, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 香港均衡,          <<: *BaseLB, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 台湾均衡,          <<: *BaseLB, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 新加坡均衡,        <<: *BaseLB, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 日本均衡,          <<: *BaseLB, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 美国均衡,          <<: *BaseLB, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
 
   # ==================== 其他策略组 ====================
   - {name: 其它自选,          type: select, include-all: true, exclude-filter: *FilterOT, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Rainbow_1.png}
