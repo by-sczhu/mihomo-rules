@@ -59,31 +59,31 @@ proxies: []
 # ==================== 代 理 策 略 ====================
 proxy-groups:
   # ==================== 策略代理组 ====================
-  # 主要分组节点策略
+  # 主要分组-节点策略
   - {name: 默认代理,      <<: *SelectFB, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Proxy.png}
 
-  # 智能手动节点策略（AI）
+  # 智能手动-节点策略（AI）
   - {name: 智能手动,      type: select, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/proxy.png}
 
-  # 手动选择节点策略
+  # 手动选择-节点策略
   - {name: 手动选择,      type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ULB.png}
 
-  # 自动选择节点策略
+  # 自动选择-节点策略
   - {name: 自动选择,      <<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
   
-  # 负载均衡节点策略
+  # 负载均衡-节点策略
   - {name: 负载均衡,      type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png} 
 
-  # 故障转移节点策略
+  # 故障转移-节点策略
   - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available_1.png}
   
-  # 国内直连节点策略
+  # 国内直连-节点策略
   - {name: 国内直连,      <<: *SelectDC, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/China.png}
 
-  # 国外代理节点策略
+  # 国外代理-节点策略
   - {name: 国外代理,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/United_Nations.png}
   
-  # 漏网之鱼节点策略
+  # 漏网之鱼-节点策略
   - {name: 漏网之鱼,      <<: *SelectFN, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Final.png}
 
   # ==================== 规则策略组 ====================
@@ -101,7 +101,6 @@ proxy-groups:
   # Google 服务策略
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
-
 
   # Apple 服务策略
   - {name: Apple,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Apple.png}
