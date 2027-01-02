@@ -69,7 +69,7 @@ proxy-groups:
   - {name: 手动选择,      type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ULB.png}
 
   # 自动选择节点策略
-  - {name: 自动选择,      <<: *BaseUT, proxies: [香港自动, 台湾自动, 新加坡自动, 日本自动, 美国自动], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
+  - {name: 自动选择,      <<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
   
   # 负载均衡节点策略
   - {name: 负载均衡,      type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Direct.png} 
