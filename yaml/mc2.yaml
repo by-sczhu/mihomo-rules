@@ -37,7 +37,7 @@ rule-anchor:
   BaseFB: &BaseFB {type: fallback, interval: 300, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 2, empty-fallback: REJECT, hidden: false}
  
   # 负载均衡基础配置
-  BaseLB: &BaseLB {type: load-balance, strategy: consistent-hashing, interval: 600, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 3, empty-fallback: REJECT, hidden: false}
+  BaseLB: &BaseLB {type: load-balance, strategy: consistent-hashing, interval: 600, lazy: true, url: 'https://www.gstatic.com/generate_204', disable-udp: false, timeout: 5000, expected-status: 204, max-failed-times: 3, empty-fallback: REJECT, hidden: false, include-all: true}
   
   # 规则集-锚点基础配置
   DomainMrs: &DomainMrs {type: http, interval: 86400, behavior: domain, format: mrs}
@@ -139,25 +139,25 @@ proxy-groups:
 
   # ==================== 地区策略组 ====================
   # 节点选择策略组：自动 / 负载均衡
-  - {name: 香港策略,          type: select, proxies: [香港自动, 香港均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
-  - {name: 台湾策略,          type: select, proxies: [台湾自动, 台湾均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
-  - {name: 新加坡策略,        type: select, proxies: [新加坡自动, 新加坡均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
-  - {name: 日本策略,          type: select, proxies: [日本自动, 日本均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
-  - {name: 美国策略,          type: select, proxies: [美国自动, 美国均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
+  - {name: 香港策略,          type: select, include-all: true, proxies: [香港自动, 香港均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Hong_Kong.png}
+  - {name: 台湾策略,          type: select, include-all: true, proxies: [台湾自动, 台湾均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Taiwan.png}
+  - {name: 新加坡策略,        type: select, include-all: true, proxies: [新加坡自动, 新加坡均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Singapore.png}
+  - {name: 日本策略,          type: select, include-all: true, proxies: [日本自动, 日本均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Japan.png}
+  - {name: 美国策略,          type: select, include-all: true, proxies: [美国自动, 美国均衡], icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/United_States.png}
 
-  # 自动测速节点池
-  - {name: 香港自动,          <<: *BaseUT, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
-  - {name: 台湾自动,          <<: *BaseUT, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
-  - {name: 新加坡自动,        <<: *BaseUT, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
-  - {name: 日本自动,          <<: *BaseUT, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
-  - {name: 美国自动,          <<: *BaseUT, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
+  # 自动测速节点组
+  - {name: 香港自动,          <<: *BaseUT, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
+  - {name: 台湾自动,          <<: *BaseUT, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
+  - {name: 新加坡自动,        <<: *BaseUT, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
+  - {name: 日本自动,          <<: *BaseUT, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
+  - {name: 美国自动,          <<: *BaseUT, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin_1.png}
 
-  # 负载均衡-散列节点池  
-  - {name: 香港均衡,          <<: *BaseLB, include-all: true, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 台湾均衡,          <<: *BaseLB, include-all: true, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 新加坡均衡,        <<: *BaseLB, include-all: true, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 日本均衡,          <<: *BaseLB, include-all: true, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
-  - {name: 美国均衡,          <<: *BaseLB, include-all: true, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  # 负载均衡节点组  
+  - {name: 香港均衡,          <<: *BaseLB, filter: *FilterHK, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 台湾均衡,          <<: *BaseLB, filter: *FilterTW, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 新加坡均衡,        <<: *BaseLB, filter: *FilterSG, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 日本均衡,          <<: *BaseLB, filter: *FilterJP, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
+  - {name: 美国均衡,          <<: *BaseLB, filter: *FilterUS, exclude-filter: *FilterEX, icon: https://cdn.jsdelivr.net/gh/by-sczhu/Qure@master/IconSet/Color/Round_Robin.png}
 
   # ==================== 其他策略组 ====================
   - {name: 其它自选,          type: select, include-all: true, exclude-filter: *FilterOT, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Rainbow_1.png}
