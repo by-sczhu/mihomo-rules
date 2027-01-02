@@ -95,6 +95,9 @@ proxy-groups:
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
   - {name: AI,           <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Antigravity.png}
 
+  # Meta 服务策略
+  - {name: Meta,         <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
+  
   # Google 服务策略
   - {name: YouTube,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/YouTube_Music.png}
   - {name: Google,       <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Google_Search.png}
@@ -110,9 +113,6 @@ proxy-groups:
 
   # Microsoft 服务策略
   - {name: Microsoft,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Microsoft.png}
-  
-  # Meta 服务策略
-  - {name: Meta,         <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/meta.png}
   
    # X 服务策略
   - {name: Twitter,      <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Twitter.png}
