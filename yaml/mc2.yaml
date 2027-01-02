@@ -11,6 +11,13 @@ rule-anchor:
   
   # 节点订阅-锚点基础配置  
   BasePD: &BasePD {type: http, interval: 86400, proxy: DIRECT, health-check: {enable: true, url: 'https://www.gstatic.com/generate_204', interval: 600, timeout: 5000, lazy: true, expected-status: 204}, exclude-filter: *FilterEX}
+
+  # 代理选择-锚点基础配置
+  NodeUT: &NodeUT {<<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略]}  
+  NodeMF: &NodeMF {<<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略]}
+  NodeAI: &NodeAI {type: select, proxies: [新加坡策略, 日本策略, 美国策略]}
+  NodeLB: &NodeLB {type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡]}
+  NodeHD: &NodeHD {type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT]}
   
   # 节点选择-锚点基础配置
   SelectDC: &SelectDC {type: select, proxies: [DIRECT, 默认代理, 智能手动]}
@@ -63,19 +70,19 @@ proxy-groups:
   - {name: 默认代理,      <<: *SelectFB, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Proxy.png}
 
   # 智能手动-节点策略（AI）
-  - {name: 智能手动,      type: select, proxies: [新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/proxy.png}
+  - {name: 智能手动,      <<: *NodeAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/proxy.png}
 
   # 手动选择-节点策略
-  - {name: 手动选择,      type: select, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略, 其它自选, 全球手动, DIRECT], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ULB.png}
+  - {name: 手动选择,      <<: *NodeHD, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ULB.png}
 
   # 自动选择-节点策略
-  - {name: 自动选择,      <<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
+  - {name: 自动选择,      <<: *NodeUT, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
   
   # 负载均衡-节点策略
-  - {name: 负载均衡,      type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png} 
+  - {name: 负载均衡,      <<: *NodeLB, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png} 
 
   # 故障转移-节点策略
-  - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available_1.png}
+  - {name: 故障转移,      <<: *NodeMF, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available_1.png}
   
   # 国内直连-节点策略
   - {name: 国内直连,      <<: *SelectDC, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/China.png}
