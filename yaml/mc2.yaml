@@ -72,10 +72,10 @@ proxy-groups:
   - {name: 自动选择,      <<: *BaseUT, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Auto.png}
   
   # 负载均衡节点策略
-  - {name: 负载均衡,      type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Direct.png} 
+  - {name: 负载均衡,      type: select, proxies: [香港均衡, 台湾均衡, 新加坡均衡, 日本均衡, 美国均衡], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png} 
 
   # 故障转移节点策略
-  - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available.png}
+  - {name: 故障转移,      <<: *BaseFB, proxies: [香港策略, 台湾策略, 新加坡策略, 日本策略, 美国策略], icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Available_1.png}
   
   # 国内直连节点策略
   - {name: 国内直连,      <<: *SelectDC, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/China.png}
@@ -87,8 +87,10 @@ proxy-groups:
   - {name: 漏网之鱼,      <<: *SelectFN, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Final.png}
 
   # ==================== 规则策略组 ====================
+  # Speedtest 服务策略
+  - {name: Speedtest,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Speedtest.png}
+  
   # AI 服务策略
-  - {name: Claude,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Claude.png}
   - {name: Gemini,       <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/AI.png}
   - {name: ChatGPT,      <<: *SelectAI, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/ChatGPT.png}
 
@@ -133,9 +135,6 @@ proxy-groups:
   # Game 服务策略
   - {name: Steam,        <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Steam.png}
   - {name: Game,         <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/PlayStation.png}
-
-  # Speedtest 服务策略
-  - {name: Speedtest,    <<: *SelectPY, icon: https://raw.githubusercontent.com/by-sczhu/Qure/master/IconSet/Color/Speedtest.png}
 
   # ==================== 地区策略组 ====================
   # 节点选择策略组：自动 / 负载均衡
@@ -197,7 +196,7 @@ rules:
   - RULE-SET,github,Github
 
   # AI 服务规则
-  - RULE-SET,claude,Claude
+  - RULE-SET,claude,Gemini
   - RULE-SET,gemini,Gemini
   - RULE-SET,openai,ChatGPT
   - RULE-SET,category-ai-!cn,AI
